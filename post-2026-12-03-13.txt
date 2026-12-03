@@ -1,0 +1,14 @@
+The NSA said move to post-quantum crypto now. Algorand rose 18% while Bitcoin fell 12%.
+
+It has run Falcon post-quantum signatures since 2022, and Google's paper cited it as an early adopter.
+
+But only opt-in Falcon accounts are protected so far.
+
+Quantum Resistant Ledger jumped too, so the whole basket moved.
+
+I read this as a bet on a roadmap, not coverage in place.
+
+If Algorand holds the gain, readiness wins. If it fades, it was just a story.
+
+$ALGO $BTC
+#Algorand #Quantum
