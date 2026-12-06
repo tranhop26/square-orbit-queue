@@ -1,0 +1,15 @@
+ETH +12,2% TRONG 24H, NHƯNG ETHEREUM FOUNDATION VỪA RA CẢNH BÁO BẢO MẬT VỀ TORNADO CASH
+
+Đọc blog EF tối nay mà giật mình. Đường cong BN254, nền của Tornado Cash, giờ được khuyên coi là không an toàn nữa. Không phải máy lượng tử đâu, máy tính thường cũng đe dọa được.
+
+EF bảo người dùng Tornado Cash rút tiền về ví mình trong vài tuần, bình tĩnh thôi, mỗi lần nạp rút một giao dịch. RAILGUN với Privacy Pools cũng dùng chung đường cong, rollup với cầu nối dùng BN254 cũng phải xem lại.
+
+Mặt kia: chưa có vụ hack nào, chưa mất đồng nào, EF cũng không công bố chi tiết cách tấn công. ETH thì không sao cả, mạng chính không bị ảnh hưởng, ETH lên $1.443,68, dù 7 ngày vẫn -12,7%.
+
+Mình thấy đáng chú ý là chữ "bình tĩnh". Nếu đang bị rút trộm thì EF đã bảo rút ngay rồi. Phòng ngừa thôi, nhưng ở tầng nền tảng thì không nhẹ đâu ae.
+
+Cảnh báo thật hay thận trọng quá mức, dòng tiền rút khỏi Tornado tuần tới sẽ trả lời.
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+#Ethereum #Privacy
