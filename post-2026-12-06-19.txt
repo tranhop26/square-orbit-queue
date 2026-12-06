@@ -1,0 +1,16 @@
+3.187 VÍ BỊ THANH LÝ TRONG 1 NGÀY, NHƯNG 326 VÍ ÔM TỚI 85% SỐ BTC BỊ TỊCH THU
+
+Ngày 3/12, một thị trường Morpho trên Base thanh lý 3.187 ví vay cbBTC. Nghe thì đông, nhưng 326 ví trong đó, 10 ví thì 1, ôm tới 85% số cbBTC bị tịch thu, mỗi ví mất ít nhất 1 BTC. Ngày 3/12 tổng $96 triệu.
+
+Ngày 4/12 còn tệ hơn: 5.750 ví, $118 triệu bị tịch thu. 91% số bị tịch thu ngày 3/12 thuộc ví smart wallet Coinbase, khoảng 1.657 cbBTC, $83 triệu nợ USDC được trả. Ví ở giữa chỉ mất 0,009 cbBTC, khoảng $480.
+
+Cơ chế thì đơn giản: vay USDC bằng cbBTC ở 80% LTV, BTC rơi 7% là chạm ngưỡng thanh lý 86%, máy tự bán luôn.
+
+Nhưng mặt kia: người mất nhiều nhất là 326 ví lớn, còn đa số chỉ mất $480, đòn bẩy bị dọn sạch, BTC cũng đã hồi từ đáy $40.833 lên quanh $44.000.
+
+Mình thì thấy đây là retail vay một chạm bán ở đáy, không phải whale tháo chạy. Dọn đường cho đáy hay còn một đợt nữa, đợt thanh lý kế tiếp sẽ trả lời.
+
+$BTC
+#Morpho #Coinbase
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
