@@ -1,0 +1,16 @@
+Bitcoin đào chậm lại, chỉ còn 424,5 BTC mới mỗi ngày, The Currency Analytics ghi nhận
+
+Kỳ này mạng mới đào được 1.372 khối trong hơn 10 ngày, trung bình 10 phút 36 giây một khối thay vì 10 phút. Lượng BTC mới chỉ còn 424,5 BTC/ngày, thấp hơn 5,7% so với mức 450 BTC.
+
+Lý do là độ khó tăng 7,61% lên 145,09 nghìn tỷ hôm 27/11, trong khi giá rơi 42% trong một tháng. Hashprice xuống 19,28 USD, thấp kỷ lục, máy cũ lỗ khoảng 1 USD/ngày tiền điện nên thợ đào yếu bắt đầu tắt máy.
+
+Mình đọc đây là mạng tự chỉnh chứ không phải sập. Mempool.space dự báo độ khó giảm khoảng 5,7% quanh ngày 12/12, khối sẽ lại về nhịp 10 phút, lượng BTC mới về lại 450 BTC/ngày. BTC lúc này 47.745 USD, +6,1% trong 24h.
+
+Mặt kia: riêng ngày 6/12 vẫn đào 443,75 BTC, gần như đủ chỉ tiêu, nên chưa chắc thợ đào đã bỏ chạy hàng loạt. Nếu sau 12/12 khối vẫn chậm thì mới là tín hiệu xấu thật.
+
+Mạng chạy chậm lại mà giá vẫn hồi, ae đọc sao?
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$BTC
+#Bitcoin #Crypto
