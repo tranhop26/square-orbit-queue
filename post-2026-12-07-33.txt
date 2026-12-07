@@ -1,0 +1,14 @@
+Bitcoin vừa có giao dịch chống lượng tử đầu tiên trên mainnet: khối 978.456, phí 2 USD, Espresso Systems ghi nhận
+
+Tuần rồi BTC rơi 31%, từ 58.866 xuống 40.816 USD, phần lớn vì nỗi sợ lượng tử. Trong lúc thị trường hoảng loạn, nhóm Espresso ký giao dịch bằng chữ ký hash thay đường cong elliptic, ngay trên luật hiện tại của Bitcoin, không cần soft fork.
+
+Bản legacy ký 17,1 giây trên MacBook M3, an toàn 124 bit. Fisch ước tính 99,6% BTC chuyển sang địa chỉ chống lượng tử trong 64 ngày nếu dành một phần block space. Thêm 7 giao dịch nữa lên chain ở khối 978.971-978.983, Antpool, F2Pool, Foundry USA và ViaBTC đào.
+
+Mặt kia: chưa kiểm toán, khóa demo lưu dạng text thường, Espresso vẫn nói soft fork mới là cách lâu dài. Bản SegWit rẻ (1-4 USD) chỉ 80-91 bit, bắt cả mạng lưới tự chuyển coin thì còn lâu.
+
+Theo mình nỗi sợ lượng tử tuần rồi bị thổi quá tay, cái fix đã chạy trên mainnet bằng một laptop rồi.
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$BTC
+#Bitcoin #Quantum
