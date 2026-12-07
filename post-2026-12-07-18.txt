@@ -1,0 +1,16 @@
+XRP TEST XONG CHỐNG LƯỢNG TỬ, 6 VALIDATOR ĐỔI KHÓA MÀ MẠNG KHÔNG DỪNG
+
+Sáng nay CoinDesk đưa: XRP Ledger vừa thử xong chữ ký chống lượng tử trên testnet AlphaNet. 6 validator đổi khóa lần lượt, mạng vẫn chạy, xong còn gửi thử 1 XRP bằng khóa mới thành công.
+
+Lần này thử UOV, chữ ký chỉ 135 byte, bằng 1/18 Dilithium. Hôm thứ 5 họ thử Dilithium rồi. Ripple cũng kéo mục tiêu từ 2028 về 2027, Garlinghouse bảo 2028 không còn đủ sớm nữa.
+
+Mình đọc đây là tin tốt thật, nhưng chỉ mới là phòng thí nghiệm. Mạng chính chưa đổi gì, holder vẫn dùng khóa cũ, và bên foundation còn chưa chọn xài UOV hay Dilithium. Bản đề xuất code còn là nháp, chưa ai review.
+
+XRP lúc này $0,7834, +5,8% trong 24h, vốn hóa $49,78 tỷ.
+
+Foundation mà chốt được phương pháp trong năm nay thì mình tin, còn cứ thử mãi thì mainnet vẫn hở.
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$XRP
+#XRP #Quantum
