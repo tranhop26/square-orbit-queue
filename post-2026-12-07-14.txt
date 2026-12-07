@@ -1,0 +1,16 @@
+FUTURES BTC ĐẢO NGƯỢC -2%/NĂM, THỊ TRƯỜNG KHÔNG DÁM TIN THÁNG SAU
+
+Deribit vừa lật sang backwardation từ 6/12: future 30 ngày đang giao dịch dưới giá spot, tính ra -2%/năm. Future đáo hạn 25/12 ở $46.777, thấp hơn spot $46.844 lúc mình check.
+
+Funding càng lạ: Deribit trung bình 7 ngày -21%/năm, tức short đang trả tiền cho long. Ngược lại Hyperliquid +11%/năm, long trả cho short. Hai sàn lớn nói ngược nhau.
+
+Mình đọc đây là dấu hiệu thị trường chỉ tin cú bật từ $40.833 lên $46.900 trong ngắn hạn thôi. Trade basis từng nuôi cả mùa bull giờ ôm là mất -2%/năm, ai làm carry cũng phải xả bớt, mất luôn một lực mua spot.
+
+Mặt kia: backwardation cũng hay xuất hiện lúc đáy, short trả tiền cho long mà giá vẫn bật thì dễ squeeze tiếp. OI perp vẫn $22,6 tỷ, đòn bẩy chưa rời đi đâu.
+
+Future 30 ngày vượt lại trên spot hay chìm sâu thêm, ae cược bên nào?
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$BTC
+#Bitcoin #Derivatives
