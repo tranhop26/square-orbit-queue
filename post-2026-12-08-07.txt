@@ -1,0 +1,14 @@
+H100 mở pool giao dịch chủ động 1/12, đêm 4 rạng 5/12 bị Deribit ép đóng lệnh, mất 92,8 BTC và 845.000 đô la, thông cáo công ty ghi nhận
+
+H100 Group, kho bạc Bitcoin niêm yết ở Stockholm, lỗ sơ bộ khoảng 5,21 triệu đô la theo giá 47.000 đô la, bằng 2,67% tổng số Bitcoin nắm giữ. Bitcoin trên mỗi cổ phiếu giảm 301 xuống 293 satoshi.
+
+Mình đọc đây là bài học chưa đầy một tuần: đêm 4 rạng 5/12 giá quyền chọn tăng vọt kéo ký quỹ theo, rồi lệnh bị ép đóng ở giá loạn. Ngày 6/12 hội đồng quản trị quyết thu hẹp pool, hoạt động này sẽ không tiếp tục như cũ.
+
+Mặt kia: H100 đổ lỗi Deribit giữ sàn mở lúc thị trường không vận hành bình thường, đang đối thoại về giá ép đóng lệnh nhưng chưa chắc thu hồi được đồng nào. Kho bạc dài hạn còn nguyên, lợi suất từ đầu năm vẫn dương 1,4%.
+
+Lỗi ở sàn giữ thị trường mở lúc giá quyền chọn loạn, hay ở H100 tự mở pool chủ động rồi bị ép đóng lệnh, ae chọn bên nào?
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$BTC
+#Bitcoin #Deribit
