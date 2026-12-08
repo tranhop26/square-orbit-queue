@@ -1,0 +1,14 @@
+Bitget mở quyền chọn cổ phiếu Mỹ bằng USDT cho 100 mã ngay ngày đầu, khớp thẳng sàn Cboe với NYSE qua OCC, công bố hôm 8/12
+
+100 mã cổ phiếu với ETF Mỹ mở màn, chỉ đánh long call với long put. Lệnh đi thẳng ra sàn Mỹ, khớp giá NBBO. Đáo hạn OCC lo giao hàng, Bitget trả về tay mình token rToken tỉ lệ 1:1.
+
+Mình đọc đây là ví USDT cắm thẳng vào ống nước Phố Wall, khỏi mở tài khoản môi giới. rToken từ tháng 6 đã cán 6,4 tỷ đô la khối lượng spot, nhà phát hành Reality vừa vượt Robinhood lọt top 5 vốn hoá, Token Terminal ghi nhận.
+
+Mặt kia: thứ nhận về là token, không phải cổ phiếu thật, và Bitget không hứa quyền biểu quyết như cổ phiếu token hoá kiểu DTCC. Vẫn dính rủi ro nhà phát hành, option có ngày đáo hạn, còn phí "miễn hoa hồng" vẫn cộng phí sàn với phí thanh toán Mỹ.
+
+Cổ phiếu Mỹ giờ vào tới tận ví USDT, chỉ khác một điều: thứ cầm về tay vẫn là token, không phải cổ phiếu thật.
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$USDT
+#Bitget #TokenizedStocks
