@@ -1,0 +1,14 @@
+1 APE biến thành 268 triệu APE, 138 triệu APE bị rút khỏi cầu nối, khoảng 9,9 triệu đô la, Cointelegraph ghi nhận
+
+Lỗi ở tính năng yield: cộng lãi thẳng vào số dư ví. Kẻ tấn công lặp vòng 28 lần, đúc 268 triệu APE không có bảo chứng, chuyển 138 triệu APE sang Ethereum bán lấy 9,9 triệu. Chuỗi chết từ 2/12, Yuga đóng băng 130 triệu APE còn lại.
+
+Mình đọc đây là vụ hack mà AI vừa tìm ra lỗi vừa quét lại code để chứng nhận bản vá: lỗi tồn tại từ tháng 4/2026, chỉ bị phát hiện nhờ mô hình AI cải tiến, giờ OpenAI dùng Daybreak Red quét lại code 5 năm. Mục tiêu khởi động lại thứ 3 (giờ Mỹ).
+
+Mặt kia: APE vẫn -38% trong tuần, vốn hóa chỉ 45,1 triệu đô la, 9,9 triệu bị rút tương đương 22% vốn hóa. APE đáy 0,0326 đô la hôm 5/12, giờ hồi 24,0% lên 0,0452 đô la. Yuga thưởng 750.000 DAI, giữ 138 triệu APE bù số bị rút.
+
+Chuỗi chết 6 ngày vì một dòng code, sống lại nhờ AI quét code, đúng là không còn gì không thể nữa.
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$APE
+#ApeChain
