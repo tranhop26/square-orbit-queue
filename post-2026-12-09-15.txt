@@ -1,0 +1,14 @@
+Một ví vừa rút 950 triệu đô la khỏi Aave rồi gửi 850 triệu đô la vào vault tiết kiệm của Sky, CryptoSlate ghi nhận
+
+Cùng một ví, trong 3 lần rút ngày 1/12 và 6/12: 600 triệu đô la rút trong 6 phút, rồi thêm 350 triệu sau cú sập 4-5/12. Số tiền này chiếm 83% dòng tiền ròng cả tuần của vault Sky, và 57% tổng số tiền rút khỏi pool USDC của Aave.
+
+Mình đọc đây là cú chuyển nhà vì lãi suất, không phải tháo chạy: Sky trả 3,8%/năm, Aave chỉ 3,06-3,29%, chênh lệch đủ để ví này kiếm thêm 4,3 triệu đô la lãi một năm. Cũng chính ví này từng gửi 1,49 tỉ đô la vào Aave ngày 19/11, chiếm 35% cả pool.
+
+Mặt kia: tiền mặt USDC còn lại trong Aave rơi 36%, từ 874 triệu xuống 558 triệu đô la. Một ví mà đi thì cả hai giao thức đều rung, lần sau nó rút khỏi Sky thì Sky cũng chịu y vậy.
+
+Một ví chuyển nhà mà làm rung cả DeFi, ae thấy hệ này phi tập trung thật không?
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$AAVE
+#DeFi #Aave
