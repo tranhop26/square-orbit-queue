@@ -1,0 +1,14 @@
+37 ngân hàng châu Âu ra mắt stablecoin euro EURqi hôm 8/12, CoinTelegraph ghi nhận, nhưng ngày đầu chỉ có 1 địa chỉ cầm token.
+
+Qivalis, công ty do 37 ngân hàng ở 15 nước cùng sở hữu, đã công bố white paper và phát hành EURqi trên Ethereum, mỗi token neo 1:1 với euro.
+
+Động lực thì rõ: các ngân hàng muốn stablecoin euro chuẩn MiCA để phân phối qua mạng lưới của họ, thay vì để stablecoin đô la chiếm sân. Stablecoin euro hiện chỉ chiếm 0,28% thị trường toàn cầu.
+
+Nhưng mặt kia: Dune ghi nhận ngày đầu chỉ 15 EURqi được mint, 1 token được redeem, đúng 1 holder. White paper còn cho phép đóng băng và thu hồi, quyền đổi chỉ là yêu cầu với Qivalis, không phải với các ngân hàng. Ripple từng khoe BBVA và DZ BANK là khách hàng custody của mình, rồi âm thầm xóa bài khi bị hỏi vai trò của Ripple.
+
+Theo ae, tới đầu 2027 mở bán công khai thì EURqi có vượt nổi cái bóng 0,28% không, hay chỉ là tên đẹp trên giấy?
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$XRP
+#Stablecoin #Ethereum
