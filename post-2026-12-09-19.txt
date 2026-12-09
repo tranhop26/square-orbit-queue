@@ -1,0 +1,13 @@
+Hack crypto lấy đi 8,84 tỉ đô la trong 11 tháng đầu năm 2026, Immunefi ghi nhận
+
+377 vụ, gần gấp 3 so với 134 vụ cùng kỳ năm ngoái, thiệt hại khi đó mới 2,69 tỉ. Riêng tháng 11, bug bounty xác nhận 37 lỗ hổng nghiêm trọng, gấp hơn 6 lần tháng 11/2025, 19 lỗ hổng đe dọa trực tiếp tiền người dùng.
+
+Mình đọc đây là cuộc đua tốc độ: AI giúp nhà nghiên cứu báo lỗi phức tạp ở nhiều dự án trong cùng một ngày, việc trước kia mất cả tuần hay cả tháng.
+
+Mặt kia: con số 8,84 tỉ bị một vụ duy nhất kéo lên, vụ hack Binance tháng 10 chiếm hơn 6,3 tỉ. Trừ vụ đó ra thì thiệt hại còn khoảng 2,48 tỉ, thấp hơn cả năm ngoái, và tháng 11 thiệt hại giảm 40% còn 107,1 triệu. Lỗi smart contract chỉ chiếm khoảng 5% tổng thiệt hại dù là gần nửa số vụ, còn 7,3 tỉ đến từ khóa và hạ tầng bị xâm phạm.
+
+Theo mình cái đáng sợ không phải số tiền mà là tốc độ: lỗi giờ bị tìm ra trong ngày, ai tìm trước thì thắng.
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+#Crypto #Security
