@@ -1,0 +1,17 @@
+Nasdaq vừa công bố sẽ mở sàn cổ phiếu token hóa Latitude ATS vào quý 2/2027, giao dịch quyết toán ngay trong ngày thay vì chờ T+1, theo thông cáo chính thức của Nasdaq.
+
+Sàn do công ty con LeveL Markets vận hành, BNY và Payward (mẹ của Kraken) làm đối tác quyết toán, mô hình đã chạy thử trên mạng Canton.
+
+Nhưng chi tiết đáng suy nghĩ hơn cả: Nasdaq chỉ làm token do chính công ty phát hành bảo trợ, công ty được quyền quyết định cổ phiếu của mình có token hóa hay không.
+
+Trong khi token cổ phiếu ae trade trên sàn crypto phần lớn do bên thứ ba phát hành, không cần công ty đó đồng ý.
+
+Mình đọc đây là một cú rẽ: tokenized stocks có thể chia hai phe, chính chủ có sàn riêng của Nasdaq, bên thứ ba vẫn loanh quanh ngoài lề.
+
+Mọi thứ vẫn chờ phê duyệt, mốc quý 2/2027 có thể lùi, và cùng tuần Cboe cũng bắt tay Ondo đưa cổ phiếu lên chain.
+
+Nasdaq mà còn tự làm sàn token hóa thì ae hiểu trend này đi tới đâu rồi đấy.
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+#TokenizedStocks
