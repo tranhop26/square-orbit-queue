@@ -1,0 +1,14 @@
+XRP Ledger vừa bắt được lỗi tính lãi: vay trễ 61 ngày mà hệ thống tính thành 93 ngày, CoinDesk ghi nhận.
+
+Lỗi nằm ở lending sắp ra mắt: trả góp trễ kỳ nào cũng tính lãi muộn từ ngày đến hạn kỳ đó, kỳ chồng kỳ nên cùng một ngày tính 2-3 lần. Kiểm chứng chính thức tái hiện đúng ca này: 61 + 31 + 1 = 93 thay vì 61. Còn 2 lỗi nữa: rút tiền xóa cổ phần người gửi, vay quá hạn mất cờ cảnh báo.
+
+May là chưa lên mainnet nên chưa ai mất tiền. Ripple với các validator rút ủng hộ tuần trước, hoãn luôn vault ngày 9/12 và lending ngày 11/12. Bản sửa nộp 8/12, đếm mỗi giây quá hạn một lần.
+
+Mặt kia, lịch lending lùi lần hai, bản sửa còn phải qua tu chính án fixLendingProtocolV1_2, cần hơn 80% validator trong 2 tuần liên tiếp. Ủng hộ từng 30 trên 34, giờ còn 19.
+
+XRP lúc này 0,81 đô la, tăng 3,3% trong 24 giờ. Theo mình bắt lỗi trước khi lên sóng vẫn hơn để người vay trả oan, tiếc là lending cứ lùi mãi chưa có ngày mới.
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$XRP
+#XRP
