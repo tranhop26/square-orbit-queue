@@ -1,0 +1,15 @@
+Không cần tài khoản Binance, người lạ vẫn đọc được lệnh của ae, GCSA ghi nhận: 63.485 thông báo đẩy bị kéo về chỉ trong 200 giây.
+
+Trong 200 giây đó, thông báo của khoảng 2.300–3.900 tài khoản khác nhau bị lộ, gồm lệnh, vị thế, nạp rút tiền và cảnh báo bảo mật, trải trên 12 máy chủ dịch vụ của sàn.
+
+Lỗ nằm ở khâu cấp quyền: máy chủ không kiểm tra kỹ người xin dữ liệu nên rào ngăn giữa các tài khoản bị mở toang, cả web lẫn app. GCSA thử định giá dữ liệu rò: dùng dữ liệu lộ lãi gần 19% trong 1 giờ, chỉ dùng dữ liệu công khai lãi 2,6%.
+
+Mặt kia, Binance nói đã vá ngay sau khi nhận báo cáo ngày 8/12, khẳng định không mất tiền, không lộ mật khẩu. Vụ này xảy ra chỉ 6 tuần sau vụ hack ước tính 6,3 tỉ đô la của chính sàn.
+
+Theo mình, câu hỏi còn lại không phải sàn đã vá chưa, mà là lỗ hổng đã mở từ bao giờ, và đã có ai tìm ra trước GCSA chưa.
+
+Vá được lỗ hổng, nhưng dữ liệu đã rò thì không thu hồi lại được.
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+#AnNinhMang #Crypto
