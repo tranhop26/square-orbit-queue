@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ff44e93801d8",
-      "text": "The quantum scare cost Bitcoin 10% in a day and paid Anthropic 6%.\n\nSame headline, opposite trades: sell the asset the crack threatens, buy the company whose AI found it.\n\nClaude helped find the theoretical attack on Monday, and the NSA confirmed it Wednesday without naming the company.\n\nI read this as a fear trade with a face: the market prices the discoverer, not the disaster.\n\nQuantum fear or AI premium: which one is the market actually buying?\n\n$ANT $BTC\n#Anthropic #Quantum",
-      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/shot-2026-12-03-ant-tier1.png",
-      "square_url": "https://www.binance.com/en/square/post/394862552170352",
-      "queued_at": "2026-12-03T10:20:06Z",
-      "status": "pending"
-    },
-    {
       "id": "fd579cd6ff2a",
       "text": "Metaplanet sent $122 million in Bitcoin to Coinbase Prime, and the market cried sale.\n\nThose coins were promised to Superplanet a day earlier, for its Nasdaq debut.\n\nPrime is custody, not a sell button, so a deposit proves nothing on its own.\n\nIt sits on a $1.75 billion paper loss, so the fear is real even if the sale is not.\n\nI read this as restructuring, not a sale, and the next move is the judge.\n\nSale or restructuring: the coins' next move settles it.\n\n$BTC\n#Bitcoin #Metaplanet",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/shot-2026-12-03-metaplanet-tier2.png",
@@ -2002,6 +1994,15 @@
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/uma-cmc-2026-12-10-25.png",
       "square_url": "https://www.binance.com/vi/square/post/397338905063781",
       "queued_at": "2026-12-10T10:16:45.215030Z",
+      "status": "pending"
+    },
+    {
+      "id": "6eee744c391d4116ae66a41b1d6a2f30",
+      "text": "DeepSeek nhắm IPO ở định giá 250 tỉ đô la, Reuters ghi nhận, gấp gần 3 lần mức 90 tỉ đô la tháng 10. Tiền AI hình như không chảy về phía coin AI.\n\nHồ sơ nộp trước 6/2/2027, lên sàn STAR Thượng Hải giữa năm sau. Tháng 10 huy động 15 tỉ đô la. Anthropic IPO tháng 11 ở 1,5 nghìn tỉ đô la, lớn nhất lịch sử.\n\nCoin AI lẹt đẹt: TAO 149,26 đô la (-0,4%), NEAR 2,73 đô la (-2,7%), RENDER 1,10 đô la (+2,7%), AKASH 0,40 đô la (-2,5%). Cả 4 con cộng lại chưa tới 6,1 tỉ đô la, chưa bằng 1/40 định giá IPO của DeepSeek. BTC quanh 47.830 đô la (-1,9%).\n\nMình đọc đây là tiền AI đang chọn cổ phiếu chứ chưa chọn token: coin AI 3 trong 4 con đỏ cùng thị trường, chưa có dòng tiền riêng.\n\nMặt kia: Reuters nói rõ định giá và lịch trình chưa chốt; nếu DeepSeek niêm yết thành công thì dòng tiền có thể lan sang coin AI.\n\nTheo mình, chừng nào TAO với NEAR còn đỏ trong ngày BTC cũng đỏ thì mình chưa đọc đây là sóng AI thật.\n\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n\n$TAO $NEAR #AI",
+      "orbit_text": "DeepSeek nhắm IPO ở định giá 250 tỉ đô la, Reuters ghi nhận, gấp gần 3 lần mức 90 tỉ đô la tháng 10.\n\nHồ sơ nộp trước 6/2/2027, niêm yết sàn STAR Thượng Hải giữa 2027. Anthropic IPO tháng 11 ở 1,5 nghìn tỉ đô la.\n\nCoin AI lẹt đẹt: TAO 149,26 đô la (-0,4%), NEAR 2,73 đô la (-2,7%), cả 4 con cộng lại chưa tới 6,1 tỉ đô la, chưa bằng 1/40 DeepSeek.\n\nTheo mình, tiền AI đang chọn cổ phiếu chứ chưa chọn token.\n\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n\n$TAO $NEAR #AI",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/deepseek-2026-12-10-26.png",
+      "square_url": "https://www.binance.com/vi/square/post/397345970730523",
+      "queued_at": "2026-12-10T10:45:17.213368Z",
       "status": "pending"
     }
   ]
