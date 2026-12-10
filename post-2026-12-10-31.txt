@@ -1,0 +1,14 @@
+Cá voi Hyperliquid vừa cắt lỗ 1.500 BTC, bay 3,83 triệu đô la, Lookonchain ghi nhận. Đau nhất không phải số tiền, là nó tự dời stop lên rồi bị quét sạch trong 34 giây.
+
+0x0488 mở long 1.500 BTC ở 50.173 đô la. Nó dời stop từ 47.000 lên 47.811 đô la lúc 16:00, 34 giây sau khớp hết ở 47.648 đô la, tổng 71,47 triệu đô la, bằng 63% volume perp BTC của sàn trong 1 phút.
+
+Mình đọc đây không phải thị trường săn stop. Giá đang rơi mà tự kéo stop lên sát giá thì khác gì chạy ra đón dao.
+
+Một tiếng sau nó lật short 900 BTC, short lớn nhất sàn, đòn bẩy 12x, thanh lý ở 51.332 đô la. Trước cú này nó thắng 3 lệnh long liên tiếp, lãi 3,63 triệu đô la, vậy mà từ 5/12 vẫn lỗ ròng 205.000 đô la.
+
+Thắng nhiều mà vẫn lỗ, vì một lệnh thua to bằng cả 3 lệnh thắng cộng lại. BTC lúc mình viết khoảng 48.345 đô la, giảm 2,6% trong 24 giờ, tối nay 20:30 có CPI Mỹ.
+
+Theo ae, cú lật short 900 BTC này là tỉnh táo hay trả thù thị trường?
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+$BTC #Bitcoin
