@@ -1,0 +1,12 @@
+Cảnh báo này làm mình lạnh gáy: Ledger chạy bản dưới 2.6.0 có thể lộ khóa riêng của địa chỉ Taproot, Cointelegraph ghi nhận, vài ví bc1p đã bị rút sạch mấy ngày qua.
+
+Robert Clarke, đồng sáng lập Satflow, phát hiện ra: chỉ địa chỉ Taproot đầu bc1p bị ảnh hưởng, địa chỉ khác cùng seed thì không sao, seed cũng không lộ. Một nạn nhân mất 4 NodeMonkes cùng toàn bộ Runes trên ví Ledger nối Xverse.
+
+Bản 2.6.0 ra từ 17/11/2025, ai chưa cập nhật từ đó tới giờ mới nằm trong diện nguy hiểm. Udi Wertheimer bên Taproot Wizards cũng lên tiếng, vụ này có vẻ vẫn đang diễn ra.
+
+Mặt kia Ledger tới giờ vẫn chưa xác nhận, báo cáo đầy đủ của Clarke chưa công bố, anh ấy đợi mọi người chuyển tiền xong đã.
+
+Mình đọc đây là kiểu cứ làm trước, hỏi sau: cập nhật lên 2.6.0 rồi chuyển BTC Taproot sang địa chỉ mới, đợi xác nhận thì hơi muộn. Ae nào đang giữ BTC trên Ledger thì đang chạy bản nào rồi?
+
+$BTC #Bitcoin #Ledger
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
