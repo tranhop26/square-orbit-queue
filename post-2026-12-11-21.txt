@@ -1,0 +1,14 @@
+Darkfost ghi nhận lượng bitcoin gộp UTXO chạm kỷ lục 175.000 BTC mỗi ngày, trung bình 30 ngày, trị giá gần 10 tỷ đô la.
+
+Gộp UTXO là gom nhiều output lẻ thành ít output mới, chỉ tính giao dịch từ 5 input trở lên mỗi output. Coinbase cũng đang chuyển bitcoin vào ví dùng một lần từ 4/12, đợt tiếp theo 16/12, xong khoảng 19/1/2027.
+
+Vấn đề là mấy con số này làm méo cả chỉ báo lỗ: ví dụ coin chuyển ở 47.000 đô la mà lần cuối chuyển ở 55.000 thì tracker ghi lỗ 8.000 đô la mỗi coin, dù người giữ vẫn cầm nguyên.
+
+Mặt kia, bitcoin vẫn đỏ: 46.411 đô la, mất 4,1% trong ngày, 7 ngày mất 10,2%, RSI 29,8 sát ngưỡng quá bán, vốn hóa còn khoảng 932 tỷ đô la, mất mốc 1.000 tỷ.
+
+Theo mình thì đợt này số liệu lỗ trên chuỗi đang bị thổi phồng, cú kiểm tra thật là dòng tiền lên sàn có tiếp tục tăng hay không.
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$BTC
+#Bitcoin
