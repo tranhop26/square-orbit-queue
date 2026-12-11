@@ -1,0 +1,20 @@
+FDIC vừa chốt luật stablecoin ngày 10/12: ngân hàng được phát hành qua công ty con, vốn tối thiểu 5 triệu đô la, nhưng người cầm token không được bảo hiểm tiền gửi một đồng nào.
+
+Luật hiệu lực 18/1/2027, cùng ngày GENIUS Act. FDIC có 30 ngày xác nhận hồ sơ rồi 120 ngày để duyệt, quá hạn coi như duyệt. Dự trữ đủ 1 đô la mỗi token, chuộc trong 2 ngày làm việc.
+
+Stablecoin đang là thị trường 282,5 tỷ đô la: USDT 172,2 tỷ, USDC 69,6 tỷ.
+
+Đọc một cách thì cửa đã mở cho ngân hàng: lộ trình rõ ràng, đồng hồ 120 ngày.
+
+Đọc cách khác thì người cầm mới là phe thiệt: tiền dự trữ đứng tên đơn vị phát hành, bảo hiểm FDIC bảo vệ đơn vị đó, không bảo vệ người cầm.
+
+Lãi suất cũng bị khóa: cấm trả lãi chỉ vì cầm stablecoin.
+
+Mình đọc đây là luật mở cửa cho ngân hàng, không phải luật bảo vệ người cầm.
+
+Ae nghĩ sao, stablecoin ngân hàng không có bảo hiểm FDIC thì khác gì USDT, hay ae cầm vì tin tên ngân hàng?
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$USDT $USDC
+#Stablecoin
