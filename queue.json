@@ -2128,6 +2128,15 @@
       "square_url": "https://www.binance.com/vi/square/post/397581464765268",
       "queued_at": "2026-12-11T02:43:28.098Z",
       "status": "pending"
+    },
+    {
+      "id": "6f979cb0ae164df7958c635aede2f3fd",
+      "text": "Cảnh báo này làm mình lạnh gáy: Ledger chạy bản dưới 2.6.0 có thể lộ khóa riêng của địa chỉ Taproot, Cointelegraph ghi nhận, vài ví bc1p đã bị rút sạch mấy ngày qua.\n\nRobert Clarke, đồng sáng lập Satflow, phát hiện ra: chỉ địa chỉ Taproot đầu bc1p bị ảnh hưởng, địa chỉ khác cùng seed thì không sao, seed cũng không lộ. Một nạn nhân mất 4 NodeMonkes cùng toàn bộ Runes trên ví Ledger nối Xverse.\n\nBản 2.6.0 ra từ 17/11/2025, ai chưa cập nhật từ đó tới giờ mới nằm trong diện nguy hiểm. Udi Wertheimer bên Taproot Wizards cũng lên tiếng, vụ này có vẻ vẫn đang diễn ra.\n\nMặt kia Ledger tới giờ vẫn chưa xác nhận, báo cáo đầy đủ của Clarke chưa công bố, anh ấy đợi mọi người chuyển tiền xong đã.\n\nMình đọc đây là kiểu cứ làm trước, hỏi sau: cập nhật lên 2.6.0 rồi chuyển BTC Taproot sang địa chỉ mới, đợi xác nhận thì hơi muộn. Ae nào đang giữ BTC trên Ledger thì đang chạy bản nào rồi?\n\n$BTC #Bitcoin #Ledger\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n",
+      "orbit_text": "Ledger dưới bản 2.6.0 có thể lộ khóa riêng địa chỉ Taproot, Cointelegraph ghi nhận, vài ví bc1p đã bị rút sạch mấy ngày qua.\n\nClarke bên Satflow phát hiện: chỉ bc1p dính, địa chỉ khác cùng seed không sao, seed không lộ. Bản 2.6.0 ra 17/11/2025.\n\nMặt kia Ledger chưa xác nhận, báo cáo chưa công bố. Mình thì cập nhật rồi chuyển BTC Taproot sang địa chỉ mới.\n\nAe giữ BTC trên Ledger thì đang chạy bản nào rồi?\n\n$BTC #Bitcoin\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/ledger-taproot-2026-12-11-12.png",
+      "square_url": "https://www.binance.com/vi/square/post/397589182558616",
+      "queued_at": "2026-12-11T03:14:44.862268Z",
+      "status": "pending"
     }
   ]
 }
