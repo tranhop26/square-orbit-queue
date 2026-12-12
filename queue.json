@@ -2508,6 +2508,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-12T11:09:31.174343Z",
       "status": "pending"
+    },
+    {
+      "id": "fbd87779e9d3471cb9d487b1dba26e9e",
+      "text": "20.000 $BTC, khoảng 951,9 triệu đô la, vừa chuyển từ ví lạ lên Binance lúc 16:21, Whale Alert ghi nhận.\n\nGiá lúc chuyển 47.596 đô la, giá vốn trung bình 46.918, lãi thực hiện ước tính 35,7 triệu đô la sau khi giữ khoảng 21 giờ 50 phút. $BTC hiện quanh 47.719, vẫn xanh 1,6% trong 24 giờ.\n\nNhưng lên sàn chưa chắc đã bán, cũng có thể là chuyển ví vận hành. Ae đọc đây là chuẩn bị xả hay chỉ dọn ví?\n\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư. #Bitcoin",
+      "orbit_text": "20.000 $BTC, khoảng 951,9 triệu đô la, vừa chuyển từ ví lạ lên Binance lúc 16:21, Whale Alert ghi nhận.\n\nGiá lúc chuyển 47.596 đô la, giá vốn trung bình 46.918, lãi thực hiện ước tính 35,7 triệu đô la sau khi giữ khoảng 21 giờ 50 phút. $BTC hiện quanh 47.719, vẫn xanh 1,6% trong 24 giờ.\n\nNhưng lên sàn chưa chắc đã bán, cũng có thể là chuyển ví vận hành. Ae đọc đây là chuẩn bị xả hay chỉ dọn ví?\n\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư. #Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/whale-btc-2026-12-12-30.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-12T11:39:03.207765Z",
+      "status": "pending"
     }
   ]
 }
