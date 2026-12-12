@@ -1,0 +1,16 @@
+Khoảng 17.000 XBT, ước tính 2 triệu đô la, vừa bị rút khỏi Coinbase qua một lỗ hổng fork, Crypto Briefing ghi nhận sáng 12/12.
+
+Coinbase không list XBT, cũng không hỗ trợ đồng này. Hệ thống sàn cũng không bị hack theo báo cáo.
+
+XBT là hard fork của Bitcoin, tách ra ngày 8/8/2026 ở block 961.632, từ tranh cãi quanh BIP-110. Fork sao chép số dư tại điểm tách, nên sàn giữ BTC của khách cũng ngồi trên lượng XBT tương ứng, dù chưa từng niêm yết nó.
+
+Theo báo cáo, một số người dùng nạp rút BTC lặp lại, gom XBT mỗi vòng, rồi chuyển phần lớn sang sàn không cần xác minh danh tính. Hoạt động vẫn diễn ra ngày 12/12.
+
+Mặt khác, Coinbase chưa xác nhận con số 17.000 XBT hay thiệt hại 2 triệu đô la, và chưa rõ số coin đó thuộc về ai lúc fork tháng 8.
+
+Mình thấy câu hỏi lớn là coin fork của khách trên sàn thì ai là chủ thật sự. Ae nghĩ sàn nên trả cho người giữ BTC, hay coin không list thì coi như không tồn tại?
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$BTC
+#Bitcoin #Coinbase
