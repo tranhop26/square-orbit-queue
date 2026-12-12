@@ -1,0 +1,16 @@
+3.000 BTC vừa rời Babylon sau khoảng 1 năm staking, Onchain Lens ghi nhận, trị giá khoảng 138,55 triệu đô la, chuyển về ví router của Gate.
+
+Nhìn qua thì giống nạp sàn để bán, nhưng ví router là ví vận hành của Gate, chưa có bằng chứng nào cho thấy số này bị bán ra.
+
+Phía sau là đề xuất của đồng sáng lập Fisher Yu từ 17/11: dừng staking BTC trước 31/12/2026 để dồn lực cho Trustless Bitcoin Vaults. Tới giờ đề xuất vẫn chưa được bỏ phiếu.
+
+Trên Babylon còn khoảng 41.590 BTC đang stake, khoảng 2,65 tỷ đô la tính tới 20/11. 3.000 BTC vừa rút chỉ bằng 7,2% số đó, và khoảng 80% lượng stake nằm qua hai nhà cung cấp do Kraken vận hành.
+
+Mặt khác: nếu đề xuất được thông qua, 41.590 BTC có thể rút ra theo từng đợt, đó mới là con số phải để mắt tới.
+
+Ae nghĩ sao, 3.000 BTC này là phát súng đầu tiên cho 41.590 BTC còn lại, hay chỉ là một ví unstake đúng hạn?
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$BTC
+#Bitcoin #Babylon
