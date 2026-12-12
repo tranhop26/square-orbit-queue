@@ -2616,6 +2616,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-12T20:08:58.880499Z",
       "status": "pending"
+    },
+    {
+      "id": "50808eaf4d09409aa165232e98e2e704",
+      "text": "Titan giữ 7.069 $ETH, 93% lợi nhuận builder Ethereum trong 30 ngày, Bitquery ghi nhận, dù chỉ dựng 51% block từ 11/11 tới 10/12.\nBuilder còn lại cộng lại chỉ giữ 499 ETH. Riêng 3 ngày sập 3-5/12 tạo 5.062 ETH, gần như của Titan.\nMặt kia, số này chưa trừ chi phí vận hành, lại phình lên nhờ thanh lý lúc hoảng loạn.\nTheo mình, đáng ngại là nửa quyền sắp xếp giao dịch dồn vào một tay.\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n#Ethereum",
+      "orbit_text": "Titan giữ 7.069 $ETH, 93% lợi nhuận builder Ethereum trong 30 ngày, Bitquery ghi nhận, dù chỉ dựng 51% block từ 11/11 tới 10/12.\nBuilder còn lại cộng lại chỉ giữ 499 ETH. Riêng 3 ngày sập 3-5/12 tạo 5.062 ETH, gần như của Titan.\nMặt kia, số này chưa trừ chi phí vận hành, lại phình lên nhờ thanh lý lúc hoảng loạn.\nTheo mình, đáng ngại là nửa quyền sắp xếp giao dịch dồn vào một tay.\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n#Ethereum",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/titan-2026-12-13-05b.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-12T21:09:46.503198Z",
+      "status": "pending"
     }
   ]
 }
