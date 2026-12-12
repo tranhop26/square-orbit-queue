@@ -1,0 +1,12 @@
+Từ 21/12, nạp 1.000 đô la $USDC vào broker futures ở Mỹ chỉ được tính tối đa 980 đô la ký quỹ, ICE Futures U.S. ghi trong hồ sơ gửi CFTC ngày 6/12.
+
+ICE là công ty mẹ của sàn NYSE. Quy định sửa Rule 5.03(j) cho broker nhận USDC của Circle làm ký quỹ cho một số hợp đồng futures crypto được chỉ định, thanh toán qua ICE Clear U.S.
+
+Mức trừ 2% nghĩa là 1 USDC chỉ tính tối đa 98 xu, broker còn có thể định giá thấp hơn nữa. Bù lại USDC chuyển 24/7/365, kể cả cuối tuần khi ngân hàng đóng cửa, nên gọi bổ sung ký quỹ không phải chờ sáng thứ hai.
+
+Phía còn lại thì chưa chắc ăn. Đây là hồ sơ tự chứng nhận, CFTC có 10 ngày làm việc để chặn hoặc hoãn, tới 12/12 chưa thấy phản đối nào được báo cáo. ICE cũng chưa nêu tên hợp đồng cụ thể, và USDC phải giữ ở custodian có quản lý, tách riêng khỏi tài sản của broker.
+
+Ae đọc đây là stablecoin đang chui vào lõi Wall Street, hay chỉ là thêm một cách nạp tiền cho tiện?
+#Stablecoin #Crypto
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.

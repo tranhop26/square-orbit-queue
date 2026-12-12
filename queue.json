@@ -2454,6 +2454,15 @@
       "square_url": "https://www.binance.com/vi/square/post/398015548417264",
       "queued_at": "2026-12-12T08:09:29.251764Z",
       "status": "pending"
+    },
+    {
+      "id": "ee7ed8878aa74370b32ea0123b398005",
+      "text": "Từ 21/12, nạp 1.000 đô la $USDC vào broker futures ở Mỹ chỉ được tính tối đa 980 đô la ký quỹ, ICE Futures U.S. ghi trong hồ sơ gửi CFTC ngày 6/12.\n\nICE là công ty mẹ của sàn NYSE. Quy định sửa Rule 5.03(j) cho broker nhận USDC của Circle làm ký quỹ cho một số hợp đồng futures crypto được chỉ định, thanh toán qua ICE Clear U.S.\n\nMức trừ 2% nghĩa là 1 USDC chỉ tính tối đa 98 xu, broker còn có thể định giá thấp hơn nữa. Bù lại USDC chuyển 24/7/365, kể cả cuối tuần khi ngân hàng đóng cửa, nên gọi bổ sung ký quỹ không phải chờ sáng thứ hai.\n\nPhía còn lại thì chưa chắc ăn. Đây là hồ sơ tự chứng nhận, CFTC có 10 ngày làm việc để chặn hoặc hoãn, tới 12/12 chưa thấy phản đối nào được báo cáo. ICE cũng chưa nêu tên hợp đồng cụ thể, và USDC phải giữ ở custodian có quản lý, tách riêng khỏi tài sản của broker.\n\nAe đọc đây là stablecoin đang chui vào lõi Wall Street, hay chỉ là thêm một cách nạp tiền cho tiện?\n#Stablecoin #Crypto\n\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.",
+      "orbit_text": "Từ 21/12, nạp 1.000 đô la $USDC vào broker futures Mỹ chỉ tính tối đa 980 đô la ký quỹ, ICE Futures U.S. ghi trong hồ sơ gửi CFTC ngày 6/12.\n\nMức trừ 2% là 1 USDC tính tối đa 98 xu. Bù lại chuyển 24/7/365, cuối tuần ngân hàng đóng vẫn bổ sung ký quỹ được.\n\nNhưng CFTC còn 10 ngày làm việc để chặn, ICE chưa nêu tên hợp đồng cụ thể.\n\nAe đọc đây là stablecoin chui vào lõi Wall Street, hay chỉ thêm một cách nạp tiền?\n#Stablecoin\n\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/ice-usdc-2026-12-12-24-final.png",
+      "square_url": "https://www.binance.com/vi/square/post/398023004953109",
+      "queued_at": "2026-12-12T08:39:51.249595Z",
+      "status": "pending"
     }
   ]
 }
