@@ -1,0 +1,10 @@
+Hylo vừa bị rút 9,86 triệu hyUSD khỏi Earn Pool chỉ trong 12 giây, PANews ghi nhận.
+
+Kẻ tấn công dùng 11 giao dịch flash loan từ một ví, khai thác chênh lệch khoảng 13% giữa hai tỷ giá hyloSOL mà giao thức tự dùng: một chạy theo thời gian thực, một chỉ cập nhật đầu mỗi epoch. Hylo bấm dừng khẩn cấp sau 13 phút, nhưng 9.863.670 hyUSD đã bị đốt khỏi pool.
+
+Theo ước tính của Hylo, kẻ tấn công chỉ giữ khoảng 5,19 triệu đô la, hơn một nửa. Khoảng 2,68 triệu đô la ở lại dưới dạng phí giao thức, 1,61 triệu đô la thành giá trị cộng thêm cho người giữ hyloSOL, 380.000 đô la là phí và trượt giá.
+
+Mặt kia không nhẹ: hyUSD đáng lẽ neo 1 đô la, có lúc rơi về 0,81 đô la trên CoinGecko. TVL theo DefiLlama tụt từ 33,5 triệu xuống 25,1 triệu đô la. Hylo treo thưởng 10% nếu trả lại 90% trong 48 giờ.
+
+Theo mình, đáng sợ không phải flash loan, mà là giao thức tự định giá cùng một tài sản bằng hai con số lệch nhau 13%. $SOL #Solana #DeFi
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
