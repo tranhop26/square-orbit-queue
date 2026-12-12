@@ -1,0 +1,12 @@
+Khoảng 1.211 BTC đang nằm trong vùng có thể bị lộ khóa vì lỗi app Bitcoin cũ của Ledger, Galaxy Research ghi nhận.
+
+Galaxy đếm khoảng 52.000 địa chỉ Taproot ký từ 55 input trở lên, bằng 0,006% nguồn cung. Từ 1/12 đến 10/12, 22 địa chỉ đã bị rút sạch đúng dấu hiệu này, mỗi địa chỉ ký trên 61 input, tổng 1,1 BTC.
+
+Lỗi nằm ở cách app cũ tạo nonce cho chữ ký Schnorr. Bản 2.6.0 ngày 12/11 đã vá, nhưng 11/12 Ledger mới xác nhận và kêu ai từng gửi BTC từ bc1p bằng app cũ hơn 2.6.0 thì coi cả tài khoản là có rủi ro. Seed phrase và địa chỉ không phải Taproot không bị ảnh hưởng.
+
+Mặt còn lại là 1.211 BTC chỉ là mức trần, tính cả mọi thiết bị ký chứ không riêng Ledger, chưa phải số đã mất. Lỗi gần như chắc ở app Ledger, không phải Bitcoin hay Taproot.
+
+Theo mình, đáng sợ nhất là bản vá có từ 12/11 mà một tháng sau mới hô chuyển tiền. Giữ lạnh mà còn phải canh changelog thì lạnh kiểu gì nữa ae.
+
+$BTC #Bitcoin #Ledger
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
