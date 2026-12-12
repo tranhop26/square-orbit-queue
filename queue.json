@@ -2580,6 +2580,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-12T16:09:08.402762Z",
       "status": "pending"
+    },
+    {
+      "id": "17de39dc3f794221ba5b64319b8af8ea",
+      "text": "$WBTC chuyển 115.660 $BTC, gần 98% dự trữ, sang địa chỉ mới hôm 12/12, OnchainBeat ghi nhận.\n99 giao dịch trị giá 5,57 tỷ đô la; dự trữ còn 117.803 BTC, đủ bao 117.788 WBTC lưu hành.\nBiT Global nói đây là phòng ngừa rủi ro lượng tử, không phải sự cố, vẫn backed 1:1.\nMặt kia, địa chỉ mới vẫn là SegWit thường, chưa là chữ ký hậu lượng tử, nên chỉ giảm lộ khóa.\nAe đọc đây là chuẩn bị sớm hay rủi ro gần hơn mình tưởng?\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n#Bitcoin",
+      "orbit_text": "$WBTC chuyển 115.660 $BTC, gần 98% dự trữ, sang địa chỉ mới hôm 12/12, OnchainBeat ghi nhận.\n99 giao dịch trị giá 5,57 tỷ đô la; dự trữ còn 117.803 BTC, đủ bao 117.788 WBTC lưu hành.\nBiT Global nói đây là phòng ngừa rủi ro lượng tử, không phải sự cố, vẫn backed 1:1.\nMặt kia, địa chỉ mới vẫn là SegWit thường, chưa là chữ ký hậu lượng tử, nên chỉ giảm lộ khóa.\nAe đọc đây là chuẩn bị sớm hay rủi ro gần hơn mình tưởng?\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n#Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/wbtc-2026-12-13-01-final.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-12T17:08:34.669076Z",
+      "status": "pending"
     }
   ]
 }
