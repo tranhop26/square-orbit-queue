@@ -1,0 +1,14 @@
+Độ khó đào Bitcoin vừa giảm 7,18% ở block 979.776 chiều nay, mempool.space ghi nhận, từ 145,09 nghìn tỷ xuống còn 134,68 nghìn tỷ.
+
+Cú giảm này gần như xóa sạch đợt tăng 7,61% hôm 27/11. Với cùng một hashrate, máy nào còn chạy sẽ đào được nhiều hơn khoảng 7,7% BTC mỗi ngày, còn phần thưởng mỗi block vẫn giữ nguyên 3,125 BTC.
+
+Lý do không đẹp lắm đâu ae: epoch vừa rồi block ra chậm, trung bình khoảng 10,8 phút thay vì 10 phút, hashrate toàn mạng quanh 957 EH/s. Mạng phải tự hạ độ khó vì một phần máy đã không còn gồng nổi.
+
+Mặt kia là hashprice vẫn quanh 21 đô la mỗi PH mỗi ngày, thấp hơn khoảng 63% so với đáy 57 đô la của năm 2022. BTC thì quanh 47.571 đô la, tăng 1,85% trong 24 giờ, Binance ghi nhận. Giảm độ khó 7% là đỡ thợ đào thật, nhưng chưa cứu nổi bài toán tiền điện.
+
+Ae đọc đây là thợ đào sắp qua đoạn capitulation, hay chỉ là máy cũ đang bỏ cuộc dần?
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$BTC
+#Bitcoin #Mining
