@@ -1,0 +1,12 @@
+$ETH quanh 1.464 đô la, xanh 1,2% trong 24 giờ, OKX ghi nhận, còn 2 ngày tới mốc test Glamsterdam trên Hoodi 15/12.
+
+Gas limit khối nhảy từ 60 triệu lên 200 triệu, nhưng chuyển ETH tới ví mới tốn 204.600 gas thay vì 21.000, Chainstack ghi nhận.
+
+Bản này trễ 50 ngày so với mốc 26/10 vì EIP-8037, mainnet vẫn chưa chốt ngày.
+
+Theo mình, test êm chưa đủ, phí tạo ví mới mới là chỗ ae cảm nhận rõ nhất.
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$ETH
+#Ethereum

@@ -2589,6 +2589,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-12T17:08:34.669076Z",
       "status": "pending"
+    },
+    {
+      "id": "e579d8a6d51d438c97d05bc6de3732d0",
+      "text": "$ETH quanh 1.464 đô la, xanh 1,2% trong 24 giờ, OKX ghi nhận, còn 2 ngày tới mốc test Glamsterdam trên Hoodi 15/12.\n\nGas limit khối nhảy từ 60 triệu lên 200 triệu, nhưng chuyển ETH tới ví mới tốn 204.600 gas thay vì 21.000, Chainstack ghi nhận.\n\nBản này trễ 50 ngày so với mốc 26/10 vì EIP-8037, mainnet vẫn chưa chốt ngày.\n\nTheo mình, test êm chưa đủ, phí tạo ví mới mới là chỗ ae cảm nhận rõ nhất.\n\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n\n$ETH\n#Ethereum",
+      "orbit_text": "$ETH quanh 1.464 đô la, xanh 1,2% trong 24 giờ, OKX ghi nhận, còn 2 ngày tới mốc test Glamsterdam trên Hoodi 15/12.\n\nGas limit khối nhảy từ 60 triệu lên 200 triệu, nhưng chuyển ETH tới ví mới tốn 204.600 gas thay vì 21.000, Chainstack ghi nhận.\n\nBản này trễ 50 ngày so với mốc 26/10 vì EIP-8037, mainnet vẫn chưa chốt ngày.\n\nTheo mình, test êm chưa đủ, phí tạo ví mới mới là chỗ ae cảm nhận rõ nhất.\n\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n\n$ETH\n#Ethereum",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/eth-cmc-2026-12-13-02.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-12T18:09:35.487874Z",
+      "status": "pending"
     }
   ]
 }
