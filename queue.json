@@ -2490,6 +2490,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-12T10:08:58.748348Z",
       "status": "pending"
+    },
+    {
+      "id": "c325c7f65bfd4605bae819d97b1a728b",
+      "text": "Wintermute short 659,81 $BTC, khoảng 31,1 triệu đô la trên Hyperliquid, Hyperliquid News ghi nhận hôm nay.\n\nĐòn bẩy 20x, chiếm 1,5% tổng short của sàn. Lúc báo cáo ra, vị thế đang lỗ thả nổi 204.000 đô la, ROE -13%, trong khi $BTC xanh khoảng 2% lên 47.683 đô la.\n\nNhưng Wintermute là market maker, short này có thể là hedge chứ chưa chắc cược giá xuống. Ae đọc đây là tín hiệu gì?\n\n#Bitcoin\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.",
+      "orbit_text": "Wintermute short 659,81 $BTC, khoảng 31,1 triệu đô la trên Hyperliquid, Hyperliquid News ghi nhận hôm nay.\n\nĐòn bẩy 20x, chiếm 1,5% tổng short của sàn. Lúc báo cáo ra, vị thế đang lỗ thả nổi 204.000 đô la, ROE -13%, trong khi $BTC xanh khoảng 2% lên 47.683 đô la.\n\nNhưng Wintermute là market maker, short này có thể là hedge chứ chưa chắc cược giá xuống. Ae đọc đây là tín hiệu gì?\n\n#Bitcoin\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/wintermute-2026-12-12-28.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-12T10:39:28.05",
+      "status": "pending"
     }
   ]
 }
