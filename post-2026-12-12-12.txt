@@ -1,0 +1,12 @@
+Cosmos Hub cắt 22% lượng $ATOM mint ra mỗi block, CoinStats ghi nhận Proposal 1063 vừa qua với 67,73% phiếu thuận.
+
+Nghe như giảm cung mạnh, nhưng đây là sửa thông số cũ từ năm 2020: chuỗi tính theo 4,36 triệu block/năm, thực tế ra khoảng 5,6 triệu block, mỗi block chừng 5,63 giây. Lệch đó đẩy lạm phát lên khoảng 12,8% thay vì trần 10%.
+
+Sau khi sửa, mỗi năm sẽ có khoảng 15,5 triệu ATOM ít được mint hơn. Đổi lại, thưởng staking gộp giảm từ 20,2% xuống 15,7% trước phí validator. Turnout đạt 59,69% với khoảng 208,7 triệu ATOM tham gia, chỉ 0,09% phiếu chống.
+
+Mình nhìn hơi tỉnh táo: ATOM quanh 1,00 đô la, vốn hóa khoảng 538 triệu đô la, giao dịch 24 giờ khoảng 17,8 triệu đô la. Phần cắt cả năm chỉ quanh 15,5 triệu đô la, chưa bằng một ngày giao dịch. Đây không phải đốt coin.
+
+Theo mình, đây là tin tốt về kỷ luật lạm phát, nhưng chưa phải cú hích giá nếu nhu cầu giữ và stake ATOM không quay lại.
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+#CosmosHub #ATOM
