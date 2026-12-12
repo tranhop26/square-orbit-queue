@@ -2436,6 +2436,15 @@
       "square_url": "https://www.binance.com/vi/square/post/398002302994501",
       "queued_at": "2026-12-12T07:15:38Z",
       "status": "pending"
+    },
+    {
+      "id": "50c0df5bf9b66149c2b61f72db35311c",
+      "text": "Độ khó đào Bitcoin vừa giảm 7,18% ở block 979.776 chiều nay, mempool.space ghi nhận, từ 145,09 nghìn tỷ xuống còn 134,68 nghìn tỷ.\n\nCú giảm này gần như xóa sạch đợt tăng 7,61% hôm 27/11. Với cùng một hashrate, máy nào còn chạy sẽ đào được nhiều hơn khoảng 7,7% BTC mỗi ngày, còn phần thưởng mỗi block vẫn giữ nguyên 3,125 BTC.\n\nLý do không đẹp lắm đâu ae: epoch vừa rồi block ra chậm, trung bình khoảng 10,8 phút thay vì 10 phút, hashrate toàn mạng quanh 957 EH/s. Mạng phải tự hạ độ khó vì một phần máy đã không còn gồng nổi.\n\nMặt kia là hashprice vẫn quanh 21 đô la mỗi PH mỗi ngày, thấp hơn khoảng 63% so với đáy 57 đô la của năm 2022. BTC thì quanh 47.571 đô la, tăng 1,85% trong 24 giờ, Binance ghi nhận. Giảm độ khó 7% là đỡ thợ đào thật, nhưng chưa cứu nổi bài toán tiền điện.\n\nAe đọc đây là thợ đào sắp qua đoạn capitulation, hay chỉ là máy cũ đang bỏ cuộc dần?\n\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n\n$BTC\n#Bitcoin #Mining",
+      "orbit_text": "Độ khó đào Bitcoin giảm 7,18% ở block 979.776, mempool.space ghi nhận, từ 145,09 nghìn tỷ xuống 134,68 nghìn tỷ.\n\nCú giảm gần như xóa đợt tăng 7,61% hôm 27/11. Máy còn chạy đào được thêm khoảng 7,7% BTC/ngày với cùng hashrate.\n\nNhưng block epoch trước ra chậm 10,8 phút, hashprice quanh 21 đô la/PH/ngày. Mạng tự hạ độ khó vì máy yếu bỏ cuộc, chưa phải tiền mua vào.\n\nAe thấy thợ đào sắp qua capitulation chưa?\n\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n\n$BTC\n#Bitcoin",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/btc-cmc-2026-12-12-22.png",
+      "square_url": "https://www.binance.com/vi/square/post/398008463518633",
+      "queued_at": "2026-12-12T07:40:41.084064Z",
+      "status": "pending"
     }
   ]
 }
