@@ -2888,6 +2888,15 @@
       "square_url": "https://www.binance.com/vi/square/post/398450707759599",
       "queued_at": "2026-12-13T13:40:08.653016Z",
       "status": "pending"
+    },
+    {
+      "id": "6d49052e901f44a180bd6e1aef8a492b",
+      "text": "$PI bay 11% lên sát đỉnh ngày 0,0595 đô mà $BTC gần như đứng yên, mình nhìn hơi kh tin.\n\nOKX ghi nhận PI quanh 0,0595 đô, volume spot 2,48 triệu đô; future long đông gấp 1,91 lần short nhưng OI chỉ 1,46 triệu đô, funding dương 0,004% nên long đang trả tiền gồng.\n\nMình nghiêng short cú đuổi này hơn, vì long đông mà tiền thật trong future lại mỏng, chỉ cần spot hụt hơi là dễ bị quét ngược.\n\nĐuổi long ở sát đỉnh ngày thế này đúng là tim phải khỏe thật!",
+      "orbit_text": "$PI bay 11% lên sát đỉnh ngày 0,0595 đô mà $BTC gần như đứng yên, mình nhìn hơi kh tin.\n\nOKX ghi nhận PI quanh 0,0595 đô, volume spot 2,48 triệu đô; future long đông gấp 1,91 lần short nhưng OI chỉ 1,46 triệu đô, funding dương 0,004% nên long đang trả tiền gồng.\n\nMình nghiêng short cú đuổi này hơn, vì long đông mà tiền thật trong future lại mỏng, chỉ cần spot hụt hơi là dễ bị quét ngược.\n\nĐuổi long ở sát đỉnh ngày thế này đúng là tim phải khỏe thật!",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/pi-cmc-2026-12-13-35-final.png",
+      "square_url": "https://www.binance.com/vi/square/post/398459857942192",
+      "queued_at": "2026-12-13T14:17:30.606885Z",
+      "status": "pending"
     }
   ]
 }
