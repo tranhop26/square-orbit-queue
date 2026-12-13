@@ -1,0 +1,7 @@
+$INIT vừa bay lên 0,238 đô xong xả về 0,184 đô, ai long đuổi đỉnh đang âm hơn 22% mà giá vẫn xanh gần 20% trong 24 giờ.
+
+CoinGecko ghi nhận volume 86,8 triệu đô gấp hơn 2 lần vốn hoá 40,5 triệu, còn future OKX short đông gấp khoảng 1,7 lần long (long/short 0,58), funding âm 0,011% nên short trả tiền gồng.
+
+Mình nghiêng long ép short hơn là short đuổi, nhưng OI OKX chỉ 2,52 triệu đô nên quét hai đầu là chuyện thường.
+
+Con này đánh future đúng kiểu tim phải khoẻ thật!
