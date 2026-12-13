@@ -2769,6 +2769,15 @@
       "square_url": "https://www.binance.com/vi/square/post/398355045481315",
       "queued_at": "2026-12-13T07:10:58.448278Z",
       "status": "pending"
+    },
+    {
+      "id": "ed41018f7c444521860a8133994fd930",
+      "text": "$SOL xanh có 0,5% trong khi $BTC với $ETH xanh hơn 2%, mà anh em future vẫn long đông gấp 3,65 lần short.\n\nOKX ghi nhận $SOL quanh 58,2 đô, funding dương 0,0065% nên long phải trả tiền giữ lệnh, còn Blockmetric ghi cá voi từ 10 triệu đô chỉ 9% long theo giá trị, đám đông nhỏ hơn lại 60% long.\n\nMình thấy kèo này short dễ thở hơn long, giá yếu nhất nhóm lớn mà long vẫn chen nhau, đỏ thêm một nhịp là long tự giẫm nhau chạy.\n\nAnh em theo cá voi đứng short hay theo đám đông long tới cùng?",
+      "orbit_text": "$SOL xanh có 0,5% trong khi $BTC với $ETH xanh hơn 2%, mà anh em future vẫn long đông gấp 3,65 lần short.\n\nOKX ghi nhận $SOL quanh 58,2 đô, funding dương 0,0065% nên long phải trả tiền giữ lệnh, còn Blockmetric ghi cá voi từ 10 triệu đô chỉ 9% long theo giá trị, đám đông nhỏ hơn lại 60% long.\n\nMình thấy kèo này short dễ thở hơn long, giá yếu nhất nhóm lớn mà long vẫn chen nhau, đỏ thêm một nhịp là long tự giẫm nhau chạy.\n\nAnh em theo cá voi đứng short hay theo đám đông long tới cùng?",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/sol-cmc-2026-12-13-22.png",
+      "square_url": "https://www.binance.com/vi/square/post/398362747270604",
+      "queued_at": "2026-12-13T07:42:26.517620Z",
+      "status": "pending"
     }
   ]
 }
