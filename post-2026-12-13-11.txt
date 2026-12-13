@@ -1,0 +1,16 @@
+Vay tiền mua coin, rồi lấy chính coin đó thế chấp để vay tiếp. Ủa, chơi vậy luôn hả ae?
+
+Ví 0xc998 vừa gom thêm 95.265 $VVV, khoảng 2,16 triệu đô la, Lookonchain ghi nhận hôm 12/12. Giờ ví này giữ 665.604 VVV, khoảng 14,8 triệu đô la.
+
+Mình đọc kỹ mới hiểu vòng lặp của nó. Trước đó ví đã để 421.636 VVV làm thế chấp trên Morpho và vay 5,2 triệu USDC. Hôm 10/12, nó vay thêm 1 triệu USDC, mua 42.579 VVV ở giá 23,5 đô la rồi nạp ngược số coin đó vào Morpho. Lần gom mới nhất cũng có 45.265 VVV đổi từ 1 triệu USDC, còn 50.000 VVV chuyển từ ví gắn nhãn Coinbase.
+
+Giá VVV giờ quanh 22,5 đô la, thấp hơn mức 23,5 đô la lúc nó mua ở vòng trước. Tức là đòn bẩy đã dựng xong mà giá chưa chạy theo hướng nó muốn.
+
+Theo mình cái đáng sợ không phải số coin, mà là vòng lặp này: giá giảm thì thế chấp mỏng đi, còn nợ USDC thì không tự giảm theo.
+
+Gan thật sự, mình nhìn thôi đã thấy chóng mặt rồi.
+
+Đây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.
+
+$VVV
+#VeniceToken #Crypto

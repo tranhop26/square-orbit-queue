@@ -2670,6 +2670,15 @@
       "square_url": "https://www.binance.com/vi/square/post/398274336109810",
       "queued_at": "2026-12-13T01:42:34.405933Z",
       "status": "pending"
+    },
+    {
+      "id": "789fc9eef89b4c5990246638e2234b83",
+      "text": "Vay tiền mua coin, rồi lấy chính coin đó thế chấp để vay tiếp. Ủa, chơi vậy luôn hả ae?\n\nVí 0xc998 vừa gom thêm 95.265 $VVV, khoảng 2,16 triệu đô la, Lookonchain ghi nhận hôm 12/12. Giờ ví này giữ 665.604 VVV, khoảng 14,8 triệu đô la.\n\nMình đọc kỹ mới hiểu vòng lặp của nó. Trước đó ví đã để 421.636 VVV làm thế chấp trên Morpho và vay 5,2 triệu USDC. Hôm 10/12, nó vay thêm 1 triệu USDC, mua 42.579 VVV ở giá 23,5 đô la rồi nạp ngược số coin đó vào Morpho. Lần gom mới nhất cũng có 45.265 VVV đổi từ 1 triệu USDC, còn 50.000 VVV chuyển từ ví gắn nhãn Coinbase.\n\nGiá VVV giờ quanh 22,5 đô la, thấp hơn mức 23,5 đô la lúc nó mua ở vòng trước. Tức là đòn bẩy đã dựng xong mà giá chưa chạy theo hướng nó muốn.\n\nTheo mình cái đáng sợ không phải số coin, mà là vòng lặp này: giá giảm thì thế chấp mỏng đi, còn nợ USDC thì không tự giảm theo.\n\nGan thật sự, mình nhìn thôi đã thấy chóng mặt rồi.\n\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n\n$VVV\n#VeniceToken #Crypto",
+      "orbit_text": "Vay tiền mua coin, rồi lấy coin đó thế chấp vay tiếp. Ủa ae?\n\nVí 0xc998 gom thêm 95.265 $VVV, khoảng 2,16 triệu đô la, Lookonchain ghi nhận hôm 12/12. Tổng giữ 665.604 VVV, khoảng 14,8 triệu đô la.\n\nTrước đó ví đã thế chấp 421.636 VVV trên Morpho, vay 5,2 triệu USDC. Giá VVV giờ quanh 22,5 đô la, dưới mức 23,5 đô la lúc mua vòng trước.\n\nGiá giảm thì thế chấp mỏng đi, nợ thì không. Gan thật sự.\n\nĐây chỉ là thông tin thị trường, không phải lời khuyên đầu tư.\n\n$VVV\n#Crypto",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/vvv-2026-12-13-11-final.png",
+      "square_url": "https://www.binance.com/vi/square/post/398281416238334",
+      "queued_at": "2026-12-13T02:11:29.788712Z",
+      "status": "pending"
     }
   ]
 }
