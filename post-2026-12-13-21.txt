@@ -1,0 +1,7 @@
+$O rơi 18,5% trong 24 giờ về 0,588 đô, mà tài khoản future vẫn short đông hơn long.
+
+CoinGecko ghi nhận vốn hoá khoảng 94 triệu đô, FDV 587 triệu đô gấp hơn 6 lần, mới 16% supply lưu hành; OKX long/short 0,63, funding dương 0,005% nên long vẫn trả tiền giữ lệnh.
+
+Mình thấy short đuổi sát đáy ngày 0,586 đô dễ bị squeeze, mình nghiêng long cú hồi hơn, nhưng hồi lên là áp lực xả từ FDV chờ sẵn.
+
+Rơi kiểu này mà long còn phải trả funding, điên thật anh em ạ!
