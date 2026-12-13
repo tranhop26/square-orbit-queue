@@ -2760,6 +2760,15 @@
       "square_url": "https://www.binance.com/vi/square/post/398348175425716",
       "queued_at": "2026-12-13T06:43:01.792492Z",
       "status": "pending"
+    },
+    {
+      "id": "9b661f6ffa0c41e2b1518bd0453495d8",
+      "text": "$O rơi 18,5% trong 24 giờ về 0,588 đô, mà tài khoản future vẫn short đông hơn long.\n\nCoinGecko ghi nhận vốn hoá khoảng 94 triệu đô, FDV 587 triệu đô gấp hơn 6 lần, mới 16% supply lưu hành; OKX long/short 0,63, funding dương 0,005% nên long vẫn trả tiền giữ lệnh.\n\nMình thấy short đuổi sát đáy ngày 0,586 đô dễ bị squeeze, mình nghiêng long cú hồi hơn, nhưng hồi lên là áp lực xả từ FDV chờ sẵn.\n\nRơi kiểu này mà long còn phải trả funding, điên thật anh em ạ!",
+      "orbit_text": "$O rơi 18,5% trong 24 giờ về 0,588 đô, mà tài khoản future vẫn short đông hơn long.\n\nCoinGecko ghi nhận vốn hoá khoảng 94 triệu đô, FDV 587 triệu đô gấp hơn 6 lần, mới 16% supply lưu hành; OKX long/short 0,63, funding dương 0,005% nên long vẫn trả tiền giữ lệnh.\n\nMình thấy short đuổi sát đáy ngày 0,586 đô dễ bị squeeze, mình nghiêng long cú hồi hơn, nhưng hồi lên là áp lực xả từ FDV chờ sẵn.\n\nRơi kiểu này mà long còn phải trả funding, điên thật anh em ạ!",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/o-cmc-2026-12-13-21.png",
+      "square_url": "https://www.binance.com/vi/square/post/398355045481315",
+      "queued_at": "2026-12-13T07:10:58.448278Z",
+      "status": "pending"
     }
   ]
 }
