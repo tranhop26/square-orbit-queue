@@ -2733,6 +2733,15 @@
       "square_url": "https://www.binance.com/vi/square/post/398325274637364",
       "queued_at": "2026-12-13T05:09:52.568425Z",
       "status": "pending"
+    },
+    {
+      "id": "963218bfa20f47cb984e9aa7ad4a14dd",
+      "text": "Chain Conflux lỗi tạo block từ 5h30 sáng nay, 3 sàn Hàn đóng nạp rút $CFX mà giá vẫn xanh, mình kh hiểu luôn.\n\nConflux xác nhận chưa thấy phát hành bất thường hay tấn công, sắp hard fork khẩn; OKX ghi CFX quanh 0,027 đô, long/short 1,37 nhưng funding âm -0,059% nên short đang trả tiền giữ lệnh.\n\nMình thấy nạp rút đóng băng thế này giá dễ bị bóp méo, mình nghiêng short hơn nếu hard fork chậm, long ở đây gồng hơi run.\n\nAnh em nghĩ long hay short bị thịt trước khi sàn mở lại nạp rút?",
+      "orbit_text": "Chain Conflux lỗi tạo block từ 5h30 sáng nay, 3 sàn Hàn đóng nạp rút $CFX mà giá vẫn xanh, mình kh hiểu luôn.\n\nConflux xác nhận chưa thấy phát hành bất thường hay tấn công, sắp hard fork khẩn; OKX ghi CFX quanh 0,027 đô, long/short 1,37 nhưng funding âm -0,059% nên short đang trả tiền giữ lệnh.\n\nMình thấy nạp rút đóng băng thế này giá dễ bị bóp méo, mình nghiêng short hơn nếu hard fork chậm, long ở đây gồng hơi run.\n\nAnh em nghĩ long hay short bị thịt trước khi sàn mở lại nạp rút?",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/cfx-conflux-2026-12-13-18.png",
+      "square_url": "https://www.binance.com/vi/square/post/398332782569744",
+      "queued_at": "2026-12-13T05:40:27.204854Z",
+      "status": "pending"
     }
   ]
 }
