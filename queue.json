@@ -2969,6 +2969,15 @@
       "square_url": "https://www.binance.com/vi/square/post/398576206562554",
       "queued_at": "2026-12-13T22:11:10.105932Z",
       "status": "pending"
+    },
+    {
+      "id": "cb2d2cf278aa4b9e909eae568e12d43c",
+      "text": "$NES spot bay hơn 30% mà future rẻ hơn spot gần 9%, funding âm 1% chạm sàn, mình kh hiểu short gồng kiểu gì nữa.\n\nOKX ghi NES spot 0,113 đô, đỉnh ngày 0,133 đô rồi xả, future chỉ 0,102 đô, long/short 1,24, OI chỉ 0,89 triệu đô; CoinGecko ghi +31,8% 24 giờ, vẫn âm 38,4% 7 ngày.\n\nMình thấy short trả tiền quá đắt để gồng, mình nghiêng chờ ép short hơn short đuổi, nhưng OI bé nên quét hai đầu vẫn dễ.\n\nAnh em đọc đây là short sắp bị ép, hay spot kéo ảo rồi future mới là giá thật?",
+      "orbit_text": "$NES spot bay hơn 30% mà future rẻ hơn spot gần 9%, funding âm 1% chạm sàn, mình kh hiểu short gồng kiểu gì nữa.\n\nOKX ghi NES spot 0,113 đô, đỉnh ngày 0,133 đô rồi xả, future chỉ 0,102 đô, long/short 1,24, OI chỉ 0,89 triệu đô; CoinGecko ghi +31,8% 24 giờ, vẫn âm 38,4% 7 ngày.\n\nMình thấy short trả tiền quá đắt để gồng, mình nghiêng chờ ép short hơn short đuổi, nhưng OI bé nên quét hai đầu vẫn dễ.\n\nAnh em đọc đây là short sắp bị ép, hay spot kéo ảo rồi future mới là giá thật?",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/nes-cmc-2026-12-14-07-final.png",
+      "square_url": "",
+      "queued_at": "2026-12-13T23:14:16.536349Z",
+      "status": "pending"
     }
   ]
 }
