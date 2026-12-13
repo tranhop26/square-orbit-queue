@@ -2850,6 +2850,15 @@
       "square_url": "https://www.binance.com/vi/square/post/398421497558610",
       "queued_at": "2026-12-13T11:41:18.716608Z",
       "status": "pending"
+    },
+    {
+      "id": "8c500d34e8d847988c5a0b535c633794",
+      "text": "$WOO bay 63% trong 7 ngày mà $BTC vẫn quanh 47k5, mình nhìn funding mới hiểu short đang gồng cỡ nào.\n\nCoinGecko ghi nhận WOO lên 0,0125 đô, +8,1% 24 giờ, volume 7,4 triệu đô so vốn hoá 23,2 triệu; OKX future long/short chỉ 0,75, funding âm -0,082% nên short trả tiền giữ lệnh.\n\nMình nghiêng long hơn vì short đông mà vẫn trả phí, nhưng OI OKX chỉ 0,61 triệu đô nên kéo một phát là quét cả hai bên.\n\nCoin nhỏ mà funding âm sâu thế này, short gồng thêm mấy hôm nữa chắc mất ngủ luôn!",
+      "orbit_text": "$WOO bay 63% trong 7 ngày mà $BTC vẫn quanh 47k5, mình nhìn funding mới hiểu short đang gồng cỡ nào.\n\nCoinGecko ghi nhận WOO lên 0,0125 đô, +8,1% 24 giờ, volume 7,4 triệu đô so vốn hoá 23,2 triệu; OKX future long/short chỉ 0,75, funding âm -0,082% nên short trả tiền giữ lệnh.\n\nMình nghiêng long hơn vì short đông mà vẫn trả phí, nhưng OI OKX chỉ 0,61 triệu đô nên kéo một phát là quét cả hai bên.\n\nCoin nhỏ mà funding âm sâu thế này, short gồng thêm mấy hôm nữa chắc mất ngủ luôn!",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/woo-cmc-2026-12-13-31.png",
+      "square_url": "https://www.binance.com/vi/square/post/398428608127446",
+      "queued_at": "2026-12-13T12:10:17.339314Z",
+      "status": "pending"
     }
   ]
 }
