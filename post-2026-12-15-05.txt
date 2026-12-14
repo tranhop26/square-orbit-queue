@@ -1,0 +1,7 @@
+Polymarket vừa thay máy, đặt lệnh từ 1.392 mili giây còn 6,8 mili giây, nhanh gấp khoảng 204 lần, giật mình thật.
+
+Decrypt ghi nhận NEX lên sóng 14/12, hủy lệnh cũng từ 716 còn 3,9 mili giây, sức chứa tăng 10 lần lên 100.000 hành động mỗi giây.
+
+Mình thấy sân prediction giờ giống future tốc độ cao, bot hủy lệnh nhanh vậy người bấm tay như mình càng dễ bị thịt, mình nghiêng chờ nhịp rõ hơn là đua tốc độ.
+
+Chậm 1 giây ngày xưa còn đỡ, giờ chậm là thành thanh khoản cho bot luôn ae!
