@@ -2978,6 +2978,15 @@
       "square_url": "",
       "queued_at": "2026-12-13T23:14:16.536349Z",
       "status": "pending"
+    },
+    {
+      "id": "1b9060b795254ba89965bd9db1a29255",
+      "text": "$KAIA bay 23% 24 giờ mà short future trả funding âm 0,70% mỗi 4 giờ, mình kh hiểu gồng kiểu gì cho nổi.\n\nCoinMarketCap ghi KAIA 0,0293 đô, volume 27,7 triệu đô tăng hơn 500%, vốn hoá 190 triệu; KuCoin future chỉ 0,0277 đô, rẻ hơn index 0,0292 đô, funding âm 0,70%.\n\nMình thấy short trả tiền quá đắt để gồng ngược sóng, mình nghiêng chờ ép short hơn short đuổi, dù OI còn mỏng nên quét hai đầu vẫn dễ.\n\nBay không tin lớn mà short nuôi long từng 4 giờ, kèo này sai phía là ví chảy máu trước!",
+      "orbit_text": "$KAIA bay 23% 24 giờ mà short future trả funding âm 0,70% mỗi 4 giờ, mình kh hiểu gồng kiểu gì cho nổi.\n\nCoinMarketCap ghi KAIA 0,0293 đô, volume 27,7 triệu đô tăng hơn 500%, vốn hoá 190 triệu; KuCoin future chỉ 0,0277 đô, rẻ hơn index 0,0292 đô, funding âm 0,70%.\n\nMình thấy short trả tiền quá đắt để gồng ngược sóng, mình nghiêng chờ ép short hơn short đuổi, dù OI còn mỏng nên quét hai đầu vẫn dễ.\n\nBay không tin lớn mà short nuôi long từng 4 giờ, kèo này sai phía là ví chảy máu trước!",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/kaia-cmc-2026-12-14-08-final.png",
+      "square_url": "https://www.binance.com/vi/square/post/398606102112484",
+      "queued_at": "2026-12-14T00:12:31.696595Z",
+      "status": "pending"
     }
   ]
 }
