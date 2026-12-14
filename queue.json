@@ -3110,6 +3110,16 @@
       "square_url": "https://www.binance.com/vi/square/post/398761791245822",
       "queued_at": "2026-12-14T10:46:06Z",
       "status": "pending"
+    },
+    {
+      "id": "aaad9ed1788a434b820c7f91d497310e",
+      "text": "MetaMask sắp tắt staking $ETH, validator bị cho ra tuần đầu tháng 1, mà long future vẫn đông gấp 2,86 lần short.\n\nMetaMask ghi Validator với Pooled Staking dừng 31/1/2027, pooled rút có thể chờ cỡ 10 ngày; OKX ghi $ETH quanh 1.455 đô, funding dương 0,0064%.\n\nMình nghiêng short cú hồi hơn long đuổi, người stake bị ép rút theo lịch mà long đông một phía thì quét xuống dễ hơn, dù ETH ra chậm, kh xả một cục.\n\nAnh em thấy long $ETH bị thịt trước, hay short đuổi bị ép vì nguồn ra quá chậm?\n",
+      "orbit_text": "MetaMask sắp tắt staking $ETH, validator bị cho ra tuần đầu tháng 1, mà long future vẫn đông gấp 2,86 lần short.\n\nMetaMask ghi Validator với Pooled Staking dừng 31/1/2027, pooled rút có thể chờ cỡ 10 ngày; OKX ghi $ETH quanh 1.455 đô, funding dương 0,0064%.\n\nMình nghiêng short cú hồi hơn long đuổi, người stake bị ép rút theo lịch mà long đông một phía thì quét xuống dễ hơn, dù ETH ra chậm, kh xả một cục.\n\nAnh em thấy long $ETH bị thịt trước, hay short đuổi bị ép vì nguồn ra quá chậm?\n",
+      "image": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/metamask-staking-2026-12-14-22-final.png",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/metamask-staking-2026-12-14-22-final.png",
+      "square_url": "https://www.binance.com/vi/square/post/398768889063627",
+      "queued_at": "2026-12-14T11:15:23Z",
+      "status": "pending"
     }
   ]
 }
