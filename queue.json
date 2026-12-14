@@ -3100,6 +3100,16 @@
       "square_url": "https://www.binance.com/vi/square/post/398753192983303",
       "queued_at": "2026-12-14T10:11:04.523166Z",
       "status": "pending"
+    },
+    {
+      "id": "46b78388c0564fda90c53d008e7f0266",
+      "text": "$TRUMP bay hơn 10% lên quanh 0,82 đô mà long future đông gấp 1,86 lần short, mình kh hiểu short gồng kiểu gì nữa.\n\nCoinMarketCap ghi volume 24 giờ 393 triệu đô, gấp rưỡi vốn hoá 263 triệu đô; OKX funding âm -0,020% nên short trả tiền giữ lệnh, OI khoảng 14 triệu đô.\n\nMình nghiêng chờ hơn long đuổi, volume to hơn cả vốn hoá là quét hai đầu rất dễ, nhưng short trả funding vậy thì ép lên vẫn còn cửa.\n\nBay không tin rõ mà long đông thế này, sai phía một nhịp là ví chảy máu trước ae!\n",
+      "orbit_text": "$TRUMP bay hơn 10% lên quanh 0,82 đô mà long future đông gấp 1,86 lần short, mình kh hiểu short gồng kiểu gì nữa.\n\nCoinMarketCap ghi volume 24 giờ 393 triệu đô, gấp rưỡi vốn hoá 263 triệu đô; OKX funding âm -0,020% nên short trả tiền giữ lệnh, OI khoảng 14 triệu đô.\n\nMình nghiêng chờ hơn long đuổi, volume to hơn cả vốn hoá là quét hai đầu rất dễ, nhưng short trả funding vậy thì ép lên vẫn còn cửa.\n\nBay không tin rõ mà long đông thế này, sai phía một nhịp là ví chảy máu trước ae!\n",
+      "image": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/trump-cmc-2026-12-14-21-final.png",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/trump-cmc-2026-12-14-21-final.png",
+      "square_url": "https://www.binance.com/vi/square/post/398761791245822",
+      "queued_at": "2026-12-14T10:46:06Z",
+      "status": "pending"
     }
   ]
 }
