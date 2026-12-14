@@ -3090,6 +3090,16 @@
       "queued_at": "2026-12-14T09:40:22.377572Z",
       "status": "pending",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/taiko-cmc-2026-12-14-19-final.png"
+    },
+    {
+      "id": "d41558b6d6424e739fda4c51bcc1b754",
+      "text": "Coinbase sắp mở future cổ phiếu Mỹ mà hồ sơ tận 107 mã, đợt đầu chỉ 57 mã, mình nhìn số này hơi lệch luôn.\n\nCoinburn dẫn hồ sơ CFTC ghi nhận 107 hợp đồng được chứng nhận, thông báo mở cửa 14/12 chỉ có 57 mã, còn 50 mã chưa có ngày, funding bị chặn ±0,10% mỗi giờ.\n\nMình thấy đây là cửa long/short cổ phiếu kiểu future thật, nhưng chưa có thanh khoản thì long đuổi hay short đuổi đều dễ bị quét spread.\n\nAnh em thấy 57 mã đầu sẽ có người chơi thật, hay chỉ là màn ra mắt cho đẹp rồi để đó?\n",
+      "orbit_text": "Coinbase sắp mở future cổ phiếu Mỹ mà hồ sơ tận 107 mã, đợt đầu chỉ 57 mã, mình nhìn số này hơi lệch luôn.\n\nCoinburn dẫn hồ sơ CFTC ghi nhận 107 hợp đồng được chứng nhận, thông báo mở cửa 14/12 chỉ có 57 mã, còn 50 mã chưa có ngày, funding bị chặn ±0,10% mỗi giờ.\n\nMình thấy đây là cửa long/short cổ phiếu kiểu future thật, nhưng chưa có thanh khoản thì long đuổi hay short đuổi đều dễ bị quét spread.\n\nAnh em thấy 57 mã đầu sẽ có người chơi thật, hay chỉ là màn ra mắt cho đẹp rồi để đó?\n",
+      "image": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/coinbase-stockperp-2026-12-14-20.png",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/coinbase-stockperp-2026-12-14-20.png",
+      "square_url": "https://www.binance.com/vi/square/post/398753192983303",
+      "queued_at": "2026-12-14T10:11:04.523166Z",
+      "status": "pending"
     }
   ]
 }
