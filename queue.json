@@ -3210,6 +3210,16 @@
       "square_url": "",
       "queued_at": "2026-12-14T17:09:32.855902Z",
       "status": "pending"
+    },
+    {
+      "id": "184179d6932f4763b91e06710806e0ed",
+      "text": "Block $BTC đông nhất từ 2015 mà phí chỉ khoảng 80 đô, mình nhìn kh hiểu luôn.\n\nCoinDesk ghi nhận block 980.072 ngày 14/12 có 11.423 giao dịch, 11.400 là mint Runes, phí 0,0017 BTC; OKX $BTC quanh 46k5, long đông gấp 2,29 lần short.\n\nMình thấy mạng đông kiểu bot mint mà long future vẫn đông một phía, mình nghiêng chờ hơn long đuổi, giá trượt là long dễ bị quét trước.\n\nAnh em thấy đây là mạng sống lại thật, hay chỉ bot mint tự chơi với nhau?",
+      "orbit_text": "Block $BTC đông nhất từ 2015 mà phí chỉ khoảng 80 đô, mình nhìn kh hiểu luôn.\n\nCoinDesk ghi nhận block 980.072 ngày 14/12 có 11.423 giao dịch, 11.400 là mint Runes, phí 0,0017 BTC; OKX $BTC quanh 46k5, long đông gấp 2,29 lần short.\n\nMình thấy mạng đông kiểu bot mint mà long future vẫn đông một phía, mình nghiêng chờ hơn long đuổi, giá trượt là long dễ bị quét trước.\n\nAnh em thấy đây là mạng sống lại thật, hay chỉ bot mint tự chơi với nhau?",
+      "image": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/btc-block-2026-12-15-02-final.png",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/btc-block-2026-12-15-02-final.png",
+      "square_url": "https://www.binance.com/vi/square/post/398871287888751",
+      "queued_at": "2026-12-14T18:11:39.820421Z",
+      "status": "pending"
     }
   ]
 }
