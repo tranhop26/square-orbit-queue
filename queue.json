@@ -3240,6 +3240,16 @@
       "square_url": "https://www.binance.com/vi/square/post/398900510437345",
       "queued_at": "2026-12-14T20:10:25.945545Z",
       "status": "pending"
+    },
+    {
+      "id": "72365de251c84ea0949ae1566d812c2b",
+      "text": "Polymarket vừa thay máy, đặt lệnh từ 1.392 mili giây còn 6,8 mili giây, nhanh gấp khoảng 204 lần, giật mình thật.\n\nDecrypt ghi nhận NEX lên sóng 14/12, hủy lệnh cũng từ 716 còn 3,9 mili giây, sức chứa tăng 10 lần lên 100.000 hành động mỗi giây.\n\nMình thấy sân prediction giờ giống future tốc độ cao, bot hủy lệnh nhanh vậy người bấm tay như mình càng dễ bị thịt, mình nghiêng chờ nhịp rõ hơn là đua tốc độ.\n\nChậm 1 giây ngày xưa còn đỡ, giờ chậm là thành thanh khoản cho bot luôn ae!",
+      "orbit_text": "Polymarket vừa thay máy, đặt lệnh từ 1.392 mili giây còn 6,8 mili giây, nhanh gấp khoảng 204 lần, giật mình thật.\n\nDecrypt ghi nhận NEX lên sóng 14/12, hủy lệnh cũng từ 716 còn 3,9 mili giây, sức chứa tăng 10 lần lên 100.000 hành động mỗi giây.\n\nMình thấy sân prediction giờ giống future tốc độ cao, bot hủy lệnh nhanh vậy người bấm tay như mình càng dễ bị thịt, mình nghiêng chờ nhịp rõ hơn là đua tốc độ.\n\nChậm 1 giây ngày xưa còn đỡ, giờ chậm là thành thanh khoản cho bot luôn ae!",
+      "image": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/polymarket-nex-2026-12-15-05-final.png",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/polymarket-nex-2026-12-15-05-final.png",
+      "square_url": "https://www.binance.com/vi/square/post/398915264727982",
+      "queued_at": "2026-12-14T21:10:38.907540Z",
+      "status": "pending"
     }
   ]
 }
