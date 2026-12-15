@@ -3511,6 +3511,16 @@
       "queued_at": "2026-12-15T12:40:19Z",
       "status": "pending",
       "image": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/eth-cmc-2026-12-15-32-final.png"
+    },
+    {
+      "id": "aa88b08dffd24b15ba96d4680549b966",
+      "text": "Vay tối đa 84% giá trị $BTC, lên 87% là bị thanh lý, cách nhau có 3 điểm thôi ae.\n\nThe Block ghi nhận Kraken mở Onchain Borrow lãi 6,5%/năm, vay USDC qua Tydro mà kh cần bán $BTC; OKX $BTC quanh 45k8 đỏ 2%, long future đông gấp 2,54 lần short.\n\nMình thấy vay sát trần lúc long đang đông là tự đeo thêm dây thanh lý, mình nghiêng chờ hơn long đuổi đoạn này.\n\nBTC chỉ cần rung nhẹ là khoản vay max cũng thành lệnh long bị ép cắt luôn, điên thật!",
+      "orbit_text": "Vay tối đa 84% giá trị $BTC, lên 87% là bị thanh lý, cách nhau có 3 điểm thôi ae.\n\nThe Block ghi nhận Kraken mở Onchain Borrow lãi 6,5%/năm, vay USDC qua Tydro mà kh cần bán $BTC; OKX $BTC quanh 45k8 đỏ 2%, long future đông gấp 2,54 lần short.\n\nMình thấy vay sát trần lúc long đang đông là tự đeo thêm dây thanh lý, mình nghiêng chờ hơn long đuổi đoạn này.\n\nBTC chỉ cần rung nhẹ là khoản vay max cũng thành lệnh long bị ép cắt luôn, điên thật!",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/kraken-borrow-2026-12-15-33-final.png",
+      "square_url": "https://www.binance.com/vi/square/post/399151315735209",
+      "queued_at": "2026-12-15T13:11:01Z",
+      "status": "pending",
+      "image": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/kraken-borrow-2026-12-15-33-final.png"
     }
   ]
 }
