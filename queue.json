@@ -3340,6 +3340,16 @@
       "square_url": "https://www.binance.com/vi/square/post/399011086411557",
       "queued_at": "2026-12-15T03:40:27Z",
       "status": "pending"
+    },
+    {
+      "id": "4f8b025d6c994f9f8b68909124329833",
+      "text": "$LAB đỏ gần 19% mà long future vẫn đông gấp 4,39 lần short, mình nhìn mà kh hiểu ae bắt đáy kiểu gì.\n\nOKX ghi future $LAB quanh 0,0183 đô, đỏ 18,7% trong 24 giờ, funding dương 0,005% nên long còn trả tiền giữ lệnh, OI khoảng 1,09 triệu đô; CoinMarketCap ghi vốn hoá 14,13 triệu đô, volume 4,97 triệu đô.\n\nChưa thấy driver rõ, mình nghiêng short dễ thở hơn, long đông một phía, thủng đáy ngày 0,0181 đô là dễ bị quét tiếp.\n\nGiá cắm đầu mà long vẫn xếp hàng, kèo này gồng là tim đập mạnh thật!",
+      "orbit_text": "$LAB đỏ gần 19% mà long future vẫn đông gấp 4,39 lần short, mình nhìn mà kh hiểu ae bắt đáy kiểu gì.\n\nOKX ghi future $LAB quanh 0,0183 đô, đỏ 18,7% trong 24 giờ, funding dương 0,005% nên long còn trả tiền giữ lệnh, OI khoảng 1,09 triệu đô; CoinMarketCap ghi vốn hoá 14,13 triệu đô, volume 4,97 triệu đô.\n\nChưa thấy driver rõ, mình nghiêng short dễ thở hơn, long đông một phía, thủng đáy ngày 0,0181 đô là dễ bị quét tiếp.\n\nGiá cắm đầu mà long vẫn xếp hàng, kèo này gồng là tim đập mạnh thật!",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/lab-cmc-2026-12-15-15-final.png",
+      "image": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/lab-cmc-2026-12-15-15-final.png",
+      "square_url": "https://www.binance.com/vi/square/post/399019000382684",
+      "queued_at": "2026-12-15T04:12:37Z",
+      "status": "pending"
     }
   ]
 }
