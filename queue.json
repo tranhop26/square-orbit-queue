@@ -3872,6 +3872,15 @@
       "square_url": "https://www.binance.com/vi/square/post/399505372837628",
       "queued_at": "2026-12-16T13:11:39Z",
       "status": "pending"
+    },
+    {
+      "id": "910840fc49db43f88cf1b2ed7c418610",
+      "text": "1,52 triệu $ETH xếp hàng rút staking, chờ tới 26 ngày, mà long future vẫn đông gấp 2,3 lần short ae.\n\nValidatorQueue ghi hàng rút 1,52 triệu ETH khoảng 2,09 tỷ đô, gấp hơn 5 lần hàng vào 300,6 nghìn ETH; tài khoản long future vẫn chiếm gần 70%.\n\nMình nghiêng short cú hồi hơn long đuổi, người staking muốn ra đông vậy mà long còn chen nhau gồng thì quét xuống vẫn dễ đau trước.\n\nMuốn rút cũng phải xếp hàng 26 ngày, gồng $ETH mùa này đúng là thử thách lòng kiên nhẫn!",
+      "orbit_text": "1,52 triệu $ETH xếp hàng rút staking, chờ tới 26 ngày, mà long future vẫn đông gấp 2,3 lần short ae.\n\nValidatorQueue ghi hàng rút 1,52 triệu ETH khoảng 2,09 tỷ đô, gấp hơn 5 lần hàng vào 300,6 nghìn ETH; tài khoản long future vẫn chiếm gần 70%.\n\nMình nghiêng short cú hồi hơn long đuổi, người staking muốn ra đông vậy mà long còn chen nhau gồng thì quét xuống vẫn dễ đau trước.\n\nMuốn rút cũng phải xếp hàng 26 ngày, gồng $ETH mùa này đúng là thử thách lòng kiên nhẫn!",
+      "image": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/eth-exit-cmc-2026-12-16-34-final.png",
+      "square_url": "https://www.binance.com/vi/square/post/399512412520517",
+      "queued_at": "2026-12-16T13:40:21Z",
+      "status": "pending"
     }
   ]
 }
