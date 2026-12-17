@@ -4096,5 +4096,14 @@
     "square_url": "orbit-only",
     "queued_at": "2026-12-17T06:27:40Z",
     "status": "pending"
+  },
+  {
+    "id": "8b3bbc12ec7146f791ed4c12b29e228b",
+    "status": "pending",
+    "queued_at": "2026-12-17T06:40:55Z",
+    "text": "$HEI sắp bị Binance gỡ spot ngày 22/12 mà giá lại bay 21,4% lên 0,02333 đô, ủa ae.\n\nCoinMarketCap ghi vốn hoá chỉ 1,91 triệu đô mà volume 24 giờ tới 11,34 triệu đô, gấp 6,6 lần vốn hoá; Binance thông báo gỡ $HEI khỏi spot ngày 22/12.\n\nMình kh dám long đuổi kèo này, thanh khoản mỏng mà volume quay vòng thế này thì cú xả xuống thường nhanh hơn cú bay lên.\n\nCoin sắp rời sàn mà tiền vẫn lao vào, anh em thấy đây là cú kéo cuối hay còn bay tiếp được nữa?",
+    "orbit_text": "$HEI sắp bị Binance gỡ spot ngày 22/12 mà giá lại bay 21,4% lên 0,02333 đô, ủa ae.\n\nCoinMarketCap ghi vốn hoá chỉ 1,91 triệu đô mà volume 24 giờ tới 11,34 triệu đô, gấp 6,6 lần vốn hoá; Binance thông báo gỡ $HEI khỏi spot ngày 22/12.\n\nMình kh dám long đuổi kèo này, thanh khoản mỏng mà volume quay vòng thế này thì cú xả xuống thường nhanh hơn cú bay lên.\n\nCoin sắp rời sàn mà tiền vẫn lao vào, anh em thấy đây là cú kéo cuối hay còn bay tiếp được nữa?",
+    "square_url": "orbit-only",
+    "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/hei-cmc-2026-12-17-24-final.png"
   }
 ]
