@@ -4087,5 +4087,14 @@
     "square_url": "orbit-only",
     "queued_at": "2026-12-17T06:13:57Z",
     "status": "pending"
+  },
+  {
+    "id": "8baddf5db9e14ee69a2d7512157d0d2f",
+    "text": "$UP tên là UP mà rơi 20,9% xuống 0,0645 đô, long future vẫn chiếm 55,2% ae.\n\nCoinMarketCap ghi vốn hoá chỉ 9,41 triệu đô, volume 24 giờ khoảng 3 triệu đô; future OKX long/short tài khoản 1,23, OI khoảng 0,56 triệu đô, funding vẫn dương nhẹ.\n\nMình nghiêng chờ short nhịp hồi hơn long bắt đáy, giá cắm đầu mà long chưa chịu nhả thì hồi lên dễ bị xả tiếp.\n\nAnh em thấy long gồng nổi cú này hay short chờ hồi mới là bên bị thịt trước?",
+    "orbit_text": "$UP tên là UP mà rơi 20,9% xuống 0,0645 đô, long future vẫn chiếm 55,2% ae.\n\nCoinMarketCap ghi vốn hoá chỉ 9,41 triệu đô, volume 24 giờ khoảng 3 triệu đô; future OKX long/short tài khoản 1,23, OI khoảng 0,56 triệu đô, funding vẫn dương nhẹ.\n\nMình nghiêng chờ short nhịp hồi hơn long bắt đáy, giá cắm đầu mà long chưa chịu nhả thì hồi lên dễ bị xả tiếp.\n\nAnh em thấy long gồng nổi cú này hay short chờ hồi mới là bên bị thịt trước?",
+    "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/up-cmc-2026-12-17-23-final.png",
+    "square_url": "orbit-only",
+    "queued_at": "2026-12-17T06:27:40Z",
+    "status": "pending"
   }
 ]
