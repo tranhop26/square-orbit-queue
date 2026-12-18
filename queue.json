@@ -4646,6 +4646,15 @@
       "orbit_text": "$LISTA bay 21,4% lên 0,1016 đô mà thanh khoản chỉ bằng 0,46% vốn hoá, xanh kiểu này quét hai đầu dễ lắm ae.\n\nCoinMarketCap ghi vốn hoá 47,63 triệu đô, volume 24 giờ 6,3 triệu đô tăng 87,5%, FDV 80,27 triệu đô; giá vẫn thấp hơn đỉnh cũ 0,843 đô khoảng 88%.\n\nMình nghiêng chờ long nhịp hồi hơn long đuổi, volume tăng thật nhưng thanh khoản mỏng, một lệnh xả lớn là long đuổi kẹt trước.\n\nAnh em thấy short bị quét tiếp hay long đuổi bị xả trước?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/lista-cmc-2026-12-18-33-final.png"
+    },
+    {
+      "id": "3e4c9707cf434f75baf2a45e2c7d6d9e",
+      "status": "pending",
+      "queued_at": "2026-12-18T08:15:11Z",
+      "text": "$KII xanh 9,6% lên 0,0865 đô mà short future vẫn đông hơn long, ngược đời thật ae.\n\nCoinMarketCap ghi vốn hoá 27,02 triệu đô, volume 24 giờ 7,26 triệu đô tăng 43,6%, FDV tận 155,68 triệu đô; OKX long/short tài khoản chỉ 0,71, OI khoảng 279 nghìn đô, funding dương 0,021%.\n\nMình nghiêng chờ long nhịp hồi hơn short đuổi, short đông trong OI mỏng dễ bị ép tiếp, nhưng FDV gấp gần 6 lần vốn hoá thì long đuổi cũng dễ dính xả.\n\nAnh em thấy short bị quét tiếp hay long trả funding bị thịt trước?",
+      "orbit_text": "$KII xanh 9,6% lên 0,0865 đô mà short future vẫn đông hơn long, ngược đời thật ae.\n\nCoinMarketCap ghi vốn hoá 27,02 triệu đô, volume 24 giờ 7,26 triệu đô tăng 43,6%, FDV tận 155,68 triệu đô; OKX long/short tài khoản chỉ 0,71, OI khoảng 279 nghìn đô, funding dương 0,021%.\n\nMình nghiêng chờ long nhịp hồi hơn short đuổi, short đông trong OI mỏng dễ bị ép tiếp, nhưng FDV gấp gần 6 lần vốn hoá thì long đuổi cũng dễ dính xả.\n\nAnh em thấy short bị quét tiếp hay long trả funding bị thịt trước?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/kii-cmc-2026-12-18-34-final.png"
     }
   ]
 }
