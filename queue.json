@@ -4520,6 +4520,15 @@
       "orbit_text": "Vốn hoá chưa tới 10 triệu đô mà volume 24 giờ 792 triệu đô, $STRN đổi tay kiểu gì vậy ae.\n\nCoinMarketCap ghi $STRN 0,06437 đô, tăng 12,23%, vốn hoá 9,97 triệu đô, Vol/Mkt Cap 7.869%; future OKX long/short tài khoản 1,98, funding âm 0,073%, OI khoảng 1,35 triệu đô.\n\nMình nghiêng chờ long nhịp hồi hơn long đuổi, volume gấp gần 79 lần vốn hoá mà OI future mỏng, long đông gấp đôi short thì xả một cú là kẹt cả đám.\n\nLong đuổi đoạn này còn ăn, hay short đang trả funding chờ quét ngược ae?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/strn-cmc-2026-12-18-19-final.png"
+    },
+    {
+      "id": "3daae5548923463a9cfaa1b97d3faaee",
+      "status": "pending",
+      "queued_at": "2026-12-18T05:11:53Z",
+      "text": "Dưới giá 2% là 43,7 triệu đô long chờ cháy, trên giá 2% chỉ 1,8 triệu đô short, $BTC lệch hẳn một phía ae.\n\nSwiftedge quét 6.152 tài khoản, khoảng 23% OI, ghi long $BTC thanh lý trong 1% dưới giá đã 42,4 triệu đô; future OKX long/short tài khoản 2,16, $BTC quanh 44k5.\n\nMình nghiêng chờ long nhịp hồi hơn long đuổi, cụm cháy nằm sát dưới giá mà long đông gấp hơn 2 lần short thì quét xuống một cú là domino.\n\nAnh em nghĩ cá quét long trước, hay giá bật lên ép short chạy trước?",
+      "orbit_text": "Dưới giá 2% là 43,7 triệu đô long chờ cháy, trên giá 2% chỉ 1,8 triệu đô short, $BTC lệch hẳn một phía ae.\n\nSwiftedge quét 6.152 tài khoản, khoảng 23% OI, ghi long $BTC thanh lý trong 1% dưới giá đã 42,4 triệu đô; future OKX long/short tài khoản 2,16, $BTC quanh 44k5.\n\nMình nghiêng chờ long nhịp hồi hơn long đuổi, cụm cháy nằm sát dưới giá mà long đông gấp hơn 2 lần short thì quét xuống một cú là domino.\n\nAnh em nghĩ cá quét long trước, hay giá bật lên ép short chạy trước?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/btc-liqmap-swiftedge-2026-12-18-20-final.png"
     }
   ]
 }
