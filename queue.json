@@ -4826,6 +4826,15 @@
       "orbit_text": "Đang đi ngang quanh 0,0323 đô, $PARTI cắm thẳng 11,52% về 0,02892 đô ae.\n\nCoinMarketCap ghi vốn hoá 19,67 triệu đô, volume 7,92 triệu đô giảm 47,83%, thanh khoản chỉ 2,45% vốn hoá; future OKX long/short tài khoản 0,97, OI khoảng 0,73 triệu đô, funding dương 0,005%.\n\nMình nghiêng chờ short nhịp hồi hơn long bắt đáy, giá rơi dựng đứng mà volume lại teo, thanh khoản mỏng long vào sớm dễ bị quét thêm một nhịp.\n\nAnh em thấy đây là cú xả xong để long, hay mới là nhịp đầu để short tiếp?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/parti-cmc-2026-12-18-53-final.png"
+    },
+    {
+      "id": "f4f0980cb60f4bbeaab8920b84b756b0",
+      "status": "pending",
+      "queued_at": "2026-12-18T13:02:36Z",
+      "text": "$WOO đỏ 7,73% về 0,01202 đô mà short future vẫn đông hơn long rõ rệt ae.\n\nCoinMarketCap ghi vốn hoá 22,71 triệu đô, volume 24 giờ 4,82 triệu đô giảm 38,71%, thanh khoản chỉ 6,57% vốn hoá; future OKX long/short tài khoản 0,65, OI khoảng 0,67 triệu đô, funding dương 0,01%.\n\nMình nghiêng chờ short nhịp hồi hơn long bắt đáy, giá rơi mà volume teo, OI mỏng thế này long vào sớm dễ bị quét thêm, dù short đông cũng dễ bị ép ngược.\n\nAnh em thấy short ăn tiếp hay long bắt đáy bị thịt trước?",
+      "orbit_text": "$WOO đỏ 7,73% về 0,01202 đô mà short future vẫn đông hơn long rõ rệt ae.\n\nCoinMarketCap ghi vốn hoá 22,71 triệu đô, volume 24 giờ 4,82 triệu đô giảm 38,71%, thanh khoản chỉ 6,57% vốn hoá; future OKX long/short tài khoản 0,65, OI khoảng 0,67 triệu đô, funding dương 0,01%.\n\nMình nghiêng chờ short nhịp hồi hơn long bắt đáy, giá rơi mà volume teo, OI mỏng thế này long vào sớm dễ bị quét thêm, dù short đông cũng dễ bị ép ngược.\n\nAnh em thấy short ăn tiếp hay long bắt đáy bị thịt trước?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/woo-cmc-2026-12-18-54-final.png"
     }
   ]
 }
