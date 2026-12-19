@@ -5177,6 +5177,15 @@
       "orbit_text": "Đáy 52 tuần 0,0175 đô hôm 15/12, giờ $WAL leo 0,02137 đô mà volume gần như đứng im ae.\n\nCoinMarketCap ghi $WAL +10,62% 24 giờ, vốn hoá 58,23 triệu đô, volume 2,23 triệu đô chỉ tăng 0,41%; future OKX long/short 1,12, OI khoảng 0,33 triệu đô.\n\nMình nghiêng chờ long nhịp hồi hơn long đuổi, giá dựng đều mà volume kh bùng, OI mỏng thì một cây đạp là long chen nhau chạy, mất 0,0193 đô thì mình sai.\n\nAnh em thấy long giữ được 0,021 đô, hay short đạp về 0,0193 đô trước?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/wal-cmc-2026-12-19-38-final.png"
+    },
+    {
+      "id": "9c0dafe8d3374c0db2b6387addfd3765",
+      "status": "pending",
+      "queued_at": "2026-12-19T09:22:35Z",
+      "text": "Giá bay 11,31% lên 0,07621 đô mà short vẫn chiếm khoảng 76% tài khoản future OKX ae.\n\nCoinMarketCap ghi $JELLYJELLY vốn hoá 76,21 triệu đô, volume 20,72 triệu đô giảm 27,53%; future OKX long/short chỉ 0,32, funding dương 0,30%, OI khoảng 6,71 triệu đô.\n\nMình nghiêng long hơn short đoạn này, short đông nghẹt mà funding vẫn dương cao thì giá giữ trên 0,074 đô là short dễ bị ép cover, mất 0,072 đô thì mình sai.\n\nAnh em thấy short bị squeeze tiếp, hay long đu đỉnh 0,076 đô bị đạp trước?",
+      "orbit_text": "Giá bay 11,31% lên 0,07621 đô mà short vẫn chiếm khoảng 76% tài khoản future OKX ae.\n\nCoinMarketCap ghi $JELLYJELLY vốn hoá 76,21 triệu đô, volume 20,72 triệu đô giảm 27,53%; future OKX long/short chỉ 0,32, funding dương 0,30%, OI khoảng 6,71 triệu đô.\n\nMình nghiêng long hơn short đoạn này, short đông nghẹt mà funding vẫn dương cao thì giá giữ trên 0,074 đô là short dễ bị ép cover, mất 0,072 đô thì mình sai.\n\nAnh em thấy short bị squeeze tiếp, hay long đu đỉnh 0,076 đô bị đạp trước?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/jellyjelly-cmc-2026-12-19-39-final.png"
     }
   ]
 }
