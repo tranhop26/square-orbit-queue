@@ -4889,6 +4889,15 @@
       "orbit_text": "Nằm im quanh 0,27 đô cả ngày, $VIRTUAL bỗng dựng cột lên 0,32 đô.\n\nCoinMarketCap ghi nhận giá 0,3077 đô, xanh 12,83% trong 24 giờ, volume 50,65 triệu đô tăng 87,92%, vốn hoá 202,82 triệu đô; future OKX long đông gấp 1,22 lần short, funding âm nhẹ 0,004%, OI khoảng 1,31 triệu đô.\n\nMình nghiêng chờ long nhịp hồi hơn short đuổi, vì giá đã hụt từ đỉnh 0,3206 đô mà long vẫn đông.\n\nAnh em thấy nhịp này long giữ được 0,30 đô hay short đạp về 0,27 đô trước?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/virtual-cmc-2026-12-19-06-final.png"
+    },
+    {
+      "id": "4d01f10c442b45bf8c9a36e9a2421458",
+      "status": "pending",
+      "queued_at": "2026-12-19T02:26:42Z",
+      "text": "$PONS bay 14,54% lên 0,1584 đô mà volume spot chỉ tăng 2,24% ae.\n\nCoinMarketCap ghi vốn hoá 105,58 triệu đô, volume 24 giờ 25,42 triệu đô; future OKX long/short tài khoản 1,46, funding dương 0,005%, OI khoảng 4,53 triệu đô.\n\nMình nghiêng chờ long nhịp hồi hơn long đuổi, giá dựng đứng phút cuối mà volume spot kh bùng theo, long lại chen gấp rưỡi short thì hụt một nhịp là đạp nhau chạy, mất 0,15 đô thì mình sai.\n\nAnh em thấy long giữ được đỉnh 0,159 đô, hay short đạp về 0,142 đô trước?",
+      "orbit_text": "$PONS bay 14,54% lên 0,1584 đô mà volume spot chỉ tăng 2,24% ae.\n\nCoinMarketCap ghi vốn hoá 105,58 triệu đô, volume 24 giờ 25,42 triệu đô; future OKX long/short tài khoản 1,46, funding dương 0,005%, OI khoảng 4,53 triệu đô.\n\nMình nghiêng chờ long nhịp hồi hơn long đuổi, giá dựng đứng phút cuối mà volume spot kh bùng theo, long lại chen gấp rưỡi short thì hụt một nhịp là đạp nhau chạy, mất 0,15 đô thì mình sai.\n\nAnh em thấy long giữ được đỉnh 0,159 đô, hay short đạp về 0,142 đô trước?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/pons-cmc-2026-12-19-07-final.png"
     }
   ]
 }
