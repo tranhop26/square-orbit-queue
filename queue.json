@@ -4844,6 +4844,15 @@
       "orbit_text": "Đỉnh cũ 0,68 đô, giờ $OL còn 0,002017 đô chia hơn 330 lần mà 24 giờ bay 26,1% ae.\n\nCoinMarketCap ghi vốn hoá mới 1,69 triệu đô, volume 24 giờ 920 nghìn đô tăng 303,2%; future OKX long/short tài khoản 1,18, funding âm 0,036%, OI khoảng 0,49 triệu đô.\n\nMình nghiêng chờ long nhịp hồi hơn short đuổi, vốn hoá bé xíu mà short đang trả funding, ép ngược phát là đau, dù FDV 10,08 triệu đô vẫn gấp gần 6 lần vốn hoá.\n\nAnh em thấy short bị ép tiếp hay long đuổi bị thịt trước?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/ol-cmc-2026-12-19-01-final.png"
+    },
+    {
+      "id": "ed72eb9fa5e9c053e13735577af8205e",
+      "status": "pending",
+      "queued_at": "2026-12-19T01:24:32Z",
+      "text": "Quỹ 2x Anthropic $ANUU 5 phiên bay 66,3% mà short future OKX vẫn đông hơn long ae.\n\nFinnhub ghi phiên 18/12 $ANUU mở 33,68 đô, đóng cửa 41,83 đô; CoinMarketCap giá 41,21 đô +23,26%, future OKX long/short 0,53, funding âm 0,48%, OI chỉ khoảng 0,25 triệu đô.\n\nMình nghiêng chờ long nhịp hồi hơn short ngược, quỹ 2x reset mỗi ngày mà short trả funding sâu trên OI mỏng thì ép ngược nhanh lắm, tụt dưới 38 đô thì mình sai.\n\nAnh em thấy short bị ép tiếp hay long đuổi đỉnh 42 đô bị thịt trước?",
+      "orbit_text": "Quỹ 2x Anthropic $ANUU 5 phiên bay 66,3% mà short future OKX vẫn đông hơn long ae.\n\nFinnhub ghi phiên 18/12 $ANUU mở 33,68 đô, đóng cửa 41,83 đô; CoinMarketCap giá 41,21 đô +23,26%, future OKX long/short 0,53, funding âm 0,48%, OI chỉ khoảng 0,25 triệu đô.\n\nMình nghiêng chờ long nhịp hồi hơn short ngược, quỹ 2x reset mỗi ngày mà short trả funding sâu trên OI mỏng thì ép ngược nhanh lắm, tụt dưới 38 đô thì mình sai.\n\nAnh em thấy short bị ép tiếp hay long đuổi đỉnh 42 đô bị thịt trước?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/anuu-cmc-2026-12-19-02-final.png"
     }
   ]
 }
