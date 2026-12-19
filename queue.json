@@ -4997,6 +4997,15 @@
       "orbit_text": "Giá leo một mạch lên 1,57 đô mà short future vẫn đông hơn long ae.\n\nCoinMarketCap ghi $MORPHO xanh 9,34% trong 24 giờ, vốn hoá 1,06 tỷ đô, volume 13,21 triệu đô giảm 8,51%; future OKX long/short 0,8, funding dương 0,005%, OI khoảng 2,46 triệu đô.\n\nMình nghiêng long hơn short đuổi, giá dựng cột mà short chưa chịu buông thì hụt nhịp dễ bị ép đóng, mất 1,48 đô thì mình sai.\n\nAnh em thấy long phá tiếp 1,61 đô, hay short đạp về 1,48 đô trước?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/morpho-cmc-2026-12-19-18-final.png"
+    },
+    {
+      "id": "1f48606c8a5341f0984d5ccf120cd215",
+      "status": "pending",
+      "queued_at": "2026-12-19T05:02:49Z",
+      "text": "Long đông gấp 1,77 lần short mà $UNI vẫn kẹt dưới 4,48 đô ae.\n\nCoinMarketCap ghi $UNI xanh 11,23% lên 4,41 đô, vốn hoá 2,74 tỷ đô, volume 307 triệu đô tăng 47,01%; future OKX long/short 1,77, funding dương 0,01%, OI khoảng 23,02 triệu đô.\n\nMình nghiêng chờ long nhịp hồi hơn long đuổi, phe long đông sẵn mà giá chưa qua nổi 4,48 đô thì hụt nhịp dễ bị xả ngược, mất 4,35 đô là mình sai.\n\nAnh em thấy long phá 4,48 đô tiếp, hay bị đạp về 4,35 đô trước?",
+      "orbit_text": "Long đông gấp 1,77 lần short mà $UNI vẫn kẹt dưới 4,48 đô ae.\n\nCoinMarketCap ghi $UNI xanh 11,23% lên 4,41 đô, vốn hoá 2,74 tỷ đô, volume 307 triệu đô tăng 47,01%; future OKX long/short 1,77, funding dương 0,01%, OI khoảng 23,02 triệu đô.\n\nMình nghiêng chờ long nhịp hồi hơn long đuổi, phe long đông sẵn mà giá chưa qua nổi 4,48 đô thì hụt nhịp dễ bị xả ngược, mất 4,35 đô là mình sai.\n\nAnh em thấy long phá 4,48 đô tiếp, hay bị đạp về 4,35 đô trước?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/uni-cmc-2026-12-19-19-final.png"
     }
   ]
 }
