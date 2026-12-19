@@ -5276,6 +5276,15 @@
       "orbit_text": "Đỉnh cũ 4,83 đô, $WIF còn 0,1214 đô mà nay dựng 8,86%, long đông gấp 2,02 lần short ae.\n\nCoinMarketCap ghi vốn hoá 121,34 triệu đô, volume 47,33 triệu đô giảm 7,55%; future OKX long/short 2,02, funding dương 0,005%, OI khoảng 3,09 triệu đô.\n\nMình nghiêng chờ short nhịp hồi hơn long đuổi, long chiếm khoảng 67% tài khoản mà volume lại giảm, giá sát đỉnh 24 giờ 0,1222 đô thì dễ bị đạp ngược.\n\nAnh em thấy $WIF phá 0,1222 đô ép short tiếp, hay long đông quá nên bị quét về 0,115 đô trước?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/wif-cmc-2026-12-19-49-final.png"
+    },
+    {
+      "id": "91c1d47dfe984e41973339a19fcd8ba2",
+      "status": "pending",
+      "queued_at": "2026-12-19T11:44:56Z",
+      "text": "Đỉnh cũ 0,2342 đô, $BRETT còn 0,002737 đô chia 86 lần mà nay dựng 10,58% ae.\n\nCoinMarketCap ghi vốn hoá 27,12 triệu đô, volume 1,93 triệu đô tăng 13,63%; future OKX long/short 1,02, funding dương 0,024%, OI chỉ khoảng 57 nghìn đô.\n\nMình nghiêng chờ long nhịp hồi hơn long đuổi, volume chỉ bằng 7,15% vốn hoá mà giá sát đỉnh 24 giờ 0,002808 đô, OI bé vậy một cây bán quét cả hai phía, mất 0,00265 đô thì mình sai.\n\nAnh em thấy $BRETT phá 0,002808 đô ép short tiếp, hay bị đạp về 0,00265 đô trước?",
+      "orbit_text": "Đỉnh cũ 0,2342 đô, $BRETT còn 0,002737 đô chia 86 lần mà nay dựng 10,58% ae.\n\nCoinMarketCap ghi vốn hoá 27,12 triệu đô, volume 1,93 triệu đô tăng 13,63%; future OKX long/short 1,02, funding dương 0,024%, OI chỉ khoảng 57 nghìn đô.\n\nMình nghiêng chờ long nhịp hồi hơn long đuổi, volume chỉ bằng 7,15% vốn hoá mà giá sát đỉnh 24 giờ 0,002808 đô, OI bé vậy một cây bán quét cả hai phía, mất 0,00265 đô thì mình sai.\n\nAnh em thấy $BRETT phá 0,002808 đô ép short tiếp, hay bị đạp về 0,00265 đô trước?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/brett-cmc-2026-12-19-50-final.png"
     }
   ]
 }
