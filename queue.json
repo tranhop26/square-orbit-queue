@@ -5060,6 +5060,15 @@
       "orbit_text": "Một tháng âm 27,24%, $NIGHT nay mới dựng 11,61% lên 0,03935 đô ae.\n\nCoinMarketCap ghi vốn hoá 653,57 triệu đô, volume 26,26 triệu đô tăng 49,55%; future OKX long/short 0,92, funding âm 0,0096%, OI khoảng 2,88 triệu đô.\n\nMình nghiêng long hơn khi short vẫn đông hơn và phải trả funding, nhưng thanh khoản chỉ 0,31% vốn hoá nên mất 0,0358 đô là mình sai.\n\nAnh em thấy short bị ép qua 0,03978 đô, hay long đuổi bị đạp về 0,0358 đô trước?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/night-cmc-2026-12-19-25-final.png"
+    },
+    {
+      "id": "f3b87bec8af447bea80c46b824729eeb",
+      "status": "pending",
+      "queued_at": "2026-12-19T06:35:53Z",
+      "text": "Cổ $CRCL đóng cửa chỉ xanh 1,6% ở 45,58 đô, future OKX cuối tuần dựng 10,3% lên 47,02 đô ae.\n\nCoinMarketCap ghi after-hours 46,52 đô, vốn hoá 11,93 tỷ đô; future OKX long/short 4,15, OI 21,19 triệu đô, Cointelegraph ghi ICE nhận USDC ký quỹ từ 21/12.\n\nMình nghiêng short hơn, long đông gấp hơn 4 lần short mà future đã cao hơn giá đóng cửa 3,2%, thứ hai cổ kh bắt kịp 47 đô là long đạp nhau, phá 47,33 đô thì mình sai.\n\nAnh em thấy long qua 47,33 đô, hay short ép về 45,58 đô trước?",
+      "orbit_text": "Cổ $CRCL đóng cửa chỉ xanh 1,6% ở 45,58 đô, future OKX cuối tuần dựng 10,3% lên 47,02 đô ae.\n\nCoinMarketCap ghi after-hours 46,52 đô, vốn hoá 11,93 tỷ đô; future OKX long/short 4,15, OI 21,19 triệu đô, Cointelegraph ghi ICE nhận USDC ký quỹ từ 21/12.\n\nMình nghiêng short hơn, long đông gấp hơn 4 lần short mà future đã cao hơn giá đóng cửa 3,2%, thứ hai cổ kh bắt kịp 47 đô là long đạp nhau, phá 47,33 đô thì mình sai.\n\nAnh em thấy long qua 47,33 đô, hay short ép về 45,58 đô trước?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/crcl-cmc-2026-12-19-26-final.png"
     }
   ]
 }
