@@ -5411,6 +5411,15 @@
       "orbit_text": "Vốn hoá còn 3,93 triệu đô mà $RECALL vẫn cắm 6,38% về 0,01393 đô ae.\n\nCoinMarketCap ghi volume 24 giờ 319,51 nghìn đô giảm 37,89%, FDV 13,93 triệu đô, lưu hành 282,49/1.000 triệu; future OKX long/short 1,02, funding dương 0,005%, OI khoảng 0,09 triệu đô.\n\nOI mỏng cỡ này thì một lệnh quét cũng làm giá giật mạnh, mình thấy dump thủng đáy dễ hơn pump nếu chưa lấy lại 0,0145 đô.\n\nAnh em thấy $RECALL thủng 0,0139 đô trước, hay bật lại 0,0145 đô làm short chạy?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/recall-cmc-2026-12-20-09-final.png"
+    },
+    {
+      "id": "12a14f9792d0452abc6061e9b9f79350",
+      "status": "pending",
+      "queued_at": "2026-12-20T03:10:03Z",
+      "text": "Lưu hành 246,48/1.000 triệu mà $YB cắm 5,67% về 0,05823 đô, FDV gấp hơn 4 lần vốn hoá ae.\n\nCoinMarketCap ghi vốn hoá 14,35 triệu đô, volume 2,35 triệu đô giảm 6,86%, FDV 58,23 triệu đô; future OKX long/short 1,20, funding dương 0,0045%, OI khoảng 0,30 triệu đô.\n\nOI mỏng mà long vẫn nhỉnh hơn short, thủng đáy 0,05801 đô là cửa dump quét tiếp sáng hơn pump, lấy lại 0,059 đô thì mình sai.\n\nAnh em thấy $YB thủng 0,05801 đô trước, hay bật lại 0,059 đô làm short chạy?",
+      "orbit_text": "Lưu hành 246,48/1.000 triệu mà $YB cắm 5,67% về 0,05823 đô, FDV gấp hơn 4 lần vốn hoá ae.\n\nCoinMarketCap ghi vốn hoá 14,35 triệu đô, volume 2,35 triệu đô giảm 6,86%, FDV 58,23 triệu đô; future OKX long/short 1,20, funding dương 0,0045%, OI khoảng 0,30 triệu đô.\n\nOI mỏng mà long vẫn nhỉnh hơn short, thủng đáy 0,05801 đô là cửa dump quét tiếp sáng hơn pump, lấy lại 0,059 đô thì mình sai.\n\nAnh em thấy $YB thủng 0,05801 đô trước, hay bật lại 0,059 đô làm short chạy?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/yb-cmc-2026-12-20-10-final.png"
     }
   ]
 }
