@@ -5438,6 +5438,15 @@
       "orbit_text": "Giá cắm 5,25% về 0,05710 đô mà long $BSB vẫn đông gấp 1,9 lần short, ae gồng kiểu gì vậy.\n\nCoinMarketCap ghi vốn hoá 14,66 triệu đô, volume 3,7 triệu đô giảm 23,12%, FDV 57,1 triệu đô; future OKX long/short 1,90, funding dương 0,005%, OI khoảng 0,37 triệu đô.\n\nLong đông vậy mà giá vẫn trượt, cửa dump quét đáy 0,05681 đô sáng hơn pump, lấy lại 0,058 đô thì mình sai.\n\nAnh em thấy $BSB thủng 0,05681 đô cho long hoảng, hay giữ đáy rồi bật lên?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/bsb-cmc-2026-12-20-12-final.png"
+    },
+    {
+      "id": "b48a7c5fd6bd4e1a817a48abd96d5bf3",
+      "status": "pending",
+      "queued_at": "2026-12-20T03:47:20Z",
+      "text": "Volume gấp gần 4 lần vốn hoá mà $W vẫn cắm 5,74% về 0,006499 đô ae.\n\nCoinMarketCap ghi vốn hoá 45,17 triệu đô, volume 174,67 triệu đô giảm 4,15%, FDV 64,99 triệu đô; future OKX long/short 1,39, funding âm 0,0034%, OI khoảng 0,70 triệu đô.\n\nVolume to vậy mà giá kh ngóc lên nổi, long còn đông hơn short thì thủng 0,0065 đô dễ dump quét tiếp hơn pump, lấy lại 0,0066 đô thì mình sai.\n\nAnh em thấy $W thủng 0,0065 đô trước, hay bật lại 0,0066 đô làm short chạy?",
+      "orbit_text": "Volume gấp gần 4 lần vốn hoá mà $W vẫn cắm 5,74% về 0,006499 đô ae.\n\nCoinMarketCap ghi vốn hoá 45,17 triệu đô, volume 174,67 triệu đô giảm 4,15%, FDV 64,99 triệu đô; future OKX long/short 1,39, funding âm 0,0034%, OI khoảng 0,70 triệu đô.\n\nVolume to vậy mà giá kh ngóc lên nổi, long còn đông hơn short thì thủng 0,0065 đô dễ dump quét tiếp hơn pump, lấy lại 0,0066 đô thì mình sai.\n\nAnh em thấy $W thủng 0,0065 đô trước, hay bật lại 0,0066 đô làm short chạy?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/w-cmc-2026-12-20-13-final.png"
     }
   ]
 }
