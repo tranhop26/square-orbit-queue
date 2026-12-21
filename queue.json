@@ -5825,6 +5825,15 @@
       "orbit_text": "Volume gấp đôi vốn hoá mà $O vẫn cắm 18,61% về 0,4628 đô, long future còn đông gấp 3,09 lần short ae.\n\nCoinMarketCap ghi vốn hoá 74,05 triệu đô, volume 146,65 triệu đô, FDV 452,86 triệu đô; OKX ghi funding âm 0,37%, OI khoảng 2,37 triệu đô, đáy ngày 0,3903 đô.\n\nFunding âm sâu vậy short đang phải trả tiền cho long giữ lệnh, mình thấy dump quét thêm dễ bị bật ngược hơn rơi thẳng, trừ khi thủng lại đáy.\n\nAe thấy long đông gấp 3 lần này là bẫy bắt đáy, hay short mới là bên sắp bị thịt?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/o-2026-12-21-01-final.png"
+    },
+    {
+      "id": "46f210856bf847959d9525120a6142ab",
+      "status": "pending",
+      "queued_at": "2026-12-21T01:26:54Z",
+      "text": "Volume bằng 34,13% vốn hoá mà $XPL vẫn cắm 7,19% về 0,02440 đô ae.\n\nCoinMarketCap ghi vốn hoá 121,73 triệu đô, volume 41,53 triệu đô, FDV 244,01 triệu đô; OKX ghi long đông gấp 1,37 lần short, OI future khoảng 3,52 triệu đô, funding dương 0,005%.\n\nGiá dí gần đáy ngày 0,02416 đô mà long còn trả funding gồng, đoạn này dump quét thủng đáy coi bộ dễ hơn pump hồi, trừ khi lấy lại 0,0248 đô.\n\nAe thấy long sắp bị thịt tiếp hay short đang đuổi quá tay rồi?",
+      "orbit_text": "Volume bằng 34,13% vốn hoá mà $XPL vẫn cắm 7,19% về 0,02440 đô ae.\n\nCoinMarketCap ghi vốn hoá 121,73 triệu đô, volume 41,53 triệu đô, FDV 244,01 triệu đô; OKX ghi long đông gấp 1,37 lần short, OI future khoảng 3,52 triệu đô, funding dương 0,005%.\n\nGiá dí gần đáy ngày 0,02416 đô mà long còn trả funding gồng, đoạn này dump quét thủng đáy coi bộ dễ hơn pump hồi, trừ khi lấy lại 0,0248 đô.\n\nAe thấy long sắp bị thịt tiếp hay short đang đuổi quá tay rồi?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/xpl-2026-12-21-02-final.png"
     }
   ]
 }
