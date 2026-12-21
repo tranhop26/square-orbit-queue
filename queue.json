@@ -6149,6 +6149,15 @@
       "orbit_text": "Volume gấp 85 lần vốn hoá mà $STRN vẫn cắm sát đáy ngày 0,0528 đô ae.\n\nCoinMarketCap ghi volume 759,15 triệu đô, vốn hoá chỉ 8,88 triệu đô, FDV 57,34 triệu đô; OKX long/short 1,69, funding âm 0,25%, OI khoảng 0,88 triệu đô.\n\nLong đông mà short còn phải trả funding sâu cỡ này, mình thấy giá dễ giật ngược quét short hơn dump tiếp, trừ khi thủng 0,0528 đô.\n\nAnh em thấy long gồng nổi hay short sắp bị thịt ngược đây?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/strn-2026-12-21-37-final.png"
+    },
+    {
+      "id": "3160c4a795c349a2b8bb7463420aabd3",
+      "status": "pending",
+      "queued_at": "2026-12-21T09:30:37Z",
+      "text": "Volume gấp hơn 5 lần vốn hoá mà $BILL vẫn cắm 7,4% về 0,003348 đô, long future đông gấp 1,89 lần short ae.\n\nCoinMarketCap ghi vốn hoá 8,13 triệu đô, volume 43 triệu đô tăng 19,37%, FDV 33,48 triệu đô; OKX funding dương 0,034%, OI khoảng 0,40 triệu đô, đáy ngày 0,003348 đô.\n\nLong đông lại trả funding cao mà giá dí đáy, mình rén dump thủng đáy quét long tiếp hơn pump thẳng, lấy lại 0,00345 đô mới khác.\n\nAnh em thấy long gồng nổi ở đáy này kh hay sắp bị thịt trước?",
+      "orbit_text": "Volume gấp hơn 5 lần vốn hoá mà $BILL vẫn cắm 7,4% về 0,003348 đô, long future đông gấp 1,89 lần short ae.\n\nCoinMarketCap ghi vốn hoá 8,13 triệu đô, volume 43 triệu đô tăng 19,37%, FDV 33,48 triệu đô; OKX funding dương 0,034%, OI khoảng 0,40 triệu đô, đáy ngày 0,003348 đô.\n\nLong đông lại trả funding cao mà giá dí đáy, mình rén dump thủng đáy quét long tiếp hơn pump thẳng, lấy lại 0,00345 đô mới khác.\n\nAnh em thấy long gồng nổi ở đáy này kh hay sắp bị thịt trước?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/bill-2026-12-21-38-final.png"
     }
   ]
 }
