@@ -5816,6 +5816,15 @@
       "orbit_text": "Giá rơi 5,93% mà long $ESP vẫn đông gấp 1,5 lần short, funding còn âm 0,049% ae.\n\nCoinMarketCap ghi $ESP 0,07742 đô, vốn hoá 40,3 triệu đô, volume 1,65 triệu đô, FDV 277,95 triệu đô; OKX ghi OI future khoảng 1,18 triệu đô, đáy ngày 0,0773 đô.\n\nLong đông mà giá cứ trượt sát đáy, mình thấy dump quét long còn dễ hơn pump, trừ khi lấy lại 0,079 đô.\n\nAe thấy short sắp bị ép vì funding âm hay long mới là bên bị thịt trước?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/esp-2026-12-20-54-final.png"
+    },
+    {
+      "id": "37a247acc413415996e117515b806a58",
+      "status": "pending",
+      "queued_at": "2026-12-21T01:13:43Z",
+      "text": "Volume gấp đôi vốn hoá mà $O vẫn cắm 18,61% về 0,4628 đô, long future còn đông gấp 3,09 lần short ae.\n\nCoinMarketCap ghi vốn hoá 74,05 triệu đô, volume 146,65 triệu đô, FDV 452,86 triệu đô; OKX ghi funding âm 0,37%, OI khoảng 2,37 triệu đô, đáy ngày 0,3903 đô.\n\nFunding âm sâu vậy short đang phải trả tiền cho long giữ lệnh, mình thấy dump quét thêm dễ bị bật ngược hơn rơi thẳng, trừ khi thủng lại đáy.\n\nAe thấy long đông gấp 3 lần này là bẫy bắt đáy, hay short mới là bên sắp bị thịt?",
+      "orbit_text": "Volume gấp đôi vốn hoá mà $O vẫn cắm 18,61% về 0,4628 đô, long future còn đông gấp 3,09 lần short ae.\n\nCoinMarketCap ghi vốn hoá 74,05 triệu đô, volume 146,65 triệu đô, FDV 452,86 triệu đô; OKX ghi funding âm 0,37%, OI khoảng 2,37 triệu đô, đáy ngày 0,3903 đô.\n\nFunding âm sâu vậy short đang phải trả tiền cho long giữ lệnh, mình thấy dump quét thêm dễ bị bật ngược hơn rơi thẳng, trừ khi thủng lại đáy.\n\nAe thấy long đông gấp 3 lần này là bẫy bắt đáy, hay short mới là bên sắp bị thịt?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/o-2026-12-21-01-final.png"
     }
   ]
 }
