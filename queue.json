@@ -7823,6 +7823,15 @@
       "orbit_text": "Spot $BTW còn 1 đô mà future chỉ 0,8888 đô, lệch hơn 11% ae, funding âm tới 0,874%.\n\nCoinMarketCap ghi BTW giảm 16,99%, vốn hoá 3,12 tỷ đô, volume 25,69 triệu đô giảm 44,7%, FDV 10,02 tỷ đô; OKX future long/short 2,19, OI khoảng 6,25 triệu đô.\n\nLong đông gấp hơn 2 lần short mà short còn phải trả funding sâu cho long, mình rén nhịp pump quét short trước, thủng đáy ngày 0,8404 đô thì lại dump thịt long.\n\nAnh em thấy BTW sắp squeeze ngược, hay long bắt đáy đông vậy là còn bị xả tiếp?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/btw-2026-12-25-03-final.png"
+    },
+    {
+      "id": "96cf20df0e7e4d0591b4e38c5c8f4844",
+      "status": "pending",
+      "queued_at": "2026-12-25T01:52:30Z",
+      "text": "$PUMP dựng 15,56% lên 0,003196 đô mà long future vẫn đông gấp 1,84 lần short, ae đuổi giá dữ vậy.\n\nCoinMarketCap ghi vốn hoá 1,44 tỷ đô, volume 204,38 triệu đô tăng 63,42%, FDV 3,19 tỷ đô; OKX future OI khoảng 16,35 triệu đô, funding dương 0,01%.\n\nĐỉnh ngày future 0,003276 đô qua được thì short còn bị pump quét, hụt dưới 0,0031 đô mình lại rén dump trả nhịp vì long đang đông quá.\n\nAnh em thấy PUMP phá đỉnh thật, hay dựng 15% vậy là long sắp bị xả ngược?",
+      "orbit_text": "$PUMP dựng 15,56% lên 0,003196 đô mà long future vẫn đông gấp 1,84 lần short, ae đuổi giá dữ vậy.\n\nCoinMarketCap ghi vốn hoá 1,44 tỷ đô, volume 204,38 triệu đô tăng 63,42%, FDV 3,19 tỷ đô; OKX future OI khoảng 16,35 triệu đô, funding dương 0,01%.\n\nĐỉnh ngày future 0,003276 đô qua được thì short còn bị pump quét, hụt dưới 0,0031 đô mình lại rén dump trả nhịp vì long đang đông quá.\n\nAnh em thấy PUMP phá đỉnh thật, hay dựng 15% vậy là long sắp bị xả ngược?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/pump-2026-12-25-04-final.png"
     }
   ]
 }
