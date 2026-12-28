@@ -9470,6 +9470,15 @@
       "orbit_text": "Long $PYTH đông 1,27 lần short mà giá vẫn dump 6,09% về 0,03745 đô, dí sát đáy ngày future 0,03726 đô ae.\n\nCoinMarketCap ghi vốn hoá 294,99 triệu đô, volume 8,87 triệu đô tăng 51,74%, FDV 374,59 triệu đô; OI future OKX khoảng 1,24 triệu đô, funding dương 0,0016%.\n\nVolume nhảy hơn nửa mà giá càng dí đáy, mình rén long bị xả tiếp nếu thủng 0,03726 đô, giữ được mốc này mới có cửa pump quét short.\n\nAnh em thấy PYTH giữ đáy hồi lên, hay long 1,27 lần mới là bên sắp bị thịt?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/pyth-2026-12-28-23-final.png"
+    },
+    {
+      "id": "e70dbb9e71c2408fb4b2444f096ba6dc",
+      "status": "pending",
+      "queued_at": "2026-12-28T06:22:25Z",
+      "text": "Short $TRUST đông gấp 1,61 lần long mà giá vẫn pump 10,23% lên 0,09013 đô, volume nhảy 221,9% luôn ae.\n\nCoinMarketCap ghi vốn hoá 16,19 triệu đô, volume 4,55 triệu đô, FDV 96,62 triệu đô; OI future OKX khoảng 1,16 triệu đô, funding dương 0,032%.\n\nĐỉnh ngày future 0,09617 đô phá lại mình thấy short đông dễ bị pump quét cắt lỗ, hụt dưới 0,088 đô thì long trả funding dương khéo bị xả ngược.\n\nAnh em thấy TRUST phá đỉnh squeeze short tiếp, hay pump dựng đứng vậy sắp bị úp?",
+      "orbit_text": "Short $TRUST đông gấp 1,61 lần long mà giá vẫn pump 10,23% lên 0,09013 đô, volume nhảy 221,9% luôn ae.\n\nCoinMarketCap ghi vốn hoá 16,19 triệu đô, volume 4,55 triệu đô, FDV 96,62 triệu đô; OI future OKX khoảng 1,16 triệu đô, funding dương 0,032%.\n\nĐỉnh ngày future 0,09617 đô phá lại mình thấy short đông dễ bị pump quét cắt lỗ, hụt dưới 0,088 đô thì long trả funding dương khéo bị xả ngược.\n\nAnh em thấy TRUST phá đỉnh squeeze short tiếp, hay pump dựng đứng vậy sắp bị úp?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/trust-2026-12-28-24-final.png"
     }
   ]
 }
