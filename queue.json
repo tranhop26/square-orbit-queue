@@ -10136,6 +10136,15 @@
       "orbit_text": "$LDO giữ 15,22 tỷ đô TVL mà vốn hoá chỉ 180,24 triệu đô, lệch này nhìn mãi vẫn thấy lạ ae.\n\nCoinMarketCap ghi giá 0,2190 đô tăng 4,25%, volume 25,46 triệu đô tăng 13,36%, FDV 219,03 triệu đô, holders 85,61K; OI future OKX khoảng 1,69 triệu đô.\n\nLong chỉ đông gấp 1,11 lần short, funding dương 0,01%, mình thấy chưa lấy lại đỉnh ngày 0,2227 đô thì phe long vẫn chưa ép được short chạy.\n\nAnh em thấy $LDO phá 0,2227 đô dựng tiếp, hay TVL to mà token vẫn bị ngó lơ?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/ldo-2026-12-29-44-final.png"
+    },
+    {
+      "id": "5c54ca908fac42ecb619cc67f9ae25c8",
+      "status": "pending",
+      "queued_at": "2026-12-29T10:56:59Z",
+      "text": "$EGLD dựng 4,43% lên 2,46 đô mà funding future OKX âm tới -0,0724%, short trả tiền mệt luôn ae.\n\nCoinMarketCap ghi vốn hoá 77,55 triệu đô, volume 5,37 triệu đô giảm 53,34%, FDV 77,49 triệu đô; OI future OKX khoảng 0,99 triệu đô.\n\nLong/short tài khoản OKX chỉ 0,95, mình thấy qua đỉnh ngày future 2,484 đô là short dễ bị ép, còn hụt dưới 2,44 đô thì đà này yếu đi nhanh.\n\nAnh em thấy $EGLD phá 2,484 đô quét short tiếp, hay volume tụt vậy là sắp đuối?",
+      "orbit_text": "$EGLD dựng 4,43% lên 2,46 đô mà funding future OKX âm tới -0,0724%, short trả tiền mệt luôn ae.\n\nCoinMarketCap ghi vốn hoá 77,55 triệu đô, volume 5,37 triệu đô giảm 53,34%, FDV 77,49 triệu đô; OI future OKX khoảng 0,99 triệu đô.\n\nLong/short tài khoản OKX chỉ 0,95, mình thấy qua đỉnh ngày future 2,484 đô là short dễ bị ép, còn hụt dưới 2,44 đô thì đà này yếu đi nhanh.\n\nAnh em thấy $EGLD phá 2,484 đô quét short tiếp, hay volume tụt vậy là sắp đuối?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/egld-2026-12-29-45-final.png"
     }
   ]
 }
