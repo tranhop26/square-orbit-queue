@@ -1,0 +1,7 @@
+$CC dựng 11,6% lên 0,09508 đô mà funding future OKX âm -0,0327%, long chỉ đông gấp 1,09 lần short ae, lệch này nhìn hơi lạ.
+
+CoinGecko ghi vốn hoá 3,833 tỷ đô, volume 24h 23,42 triệu đô, FDV 3,833 tỷ đô; OI future OKX khoảng 3,28 triệu đô.
+
+Đỉnh ngày future 0,09569 đô sát ngay trên đầu, mình thấy qua được thì short trả funding dễ bị ép, hụt dưới 0,093 đô là long đuổi giá lại mệt.
+
+Anh em thấy CC phá đỉnh dựng tiếp, hay funding âm chỉ là bẫy dụ long?
