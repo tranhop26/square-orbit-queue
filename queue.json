@@ -10046,6 +10046,15 @@
       "orbit_text": "$SPK dí sát đỉnh ngày future OKX 0,01519 đô, giá swap 0,01517 đô, long đông gấp 1,3 lần short ae.\n\nCoinMarketCap ghi giá 0,01514 đô tăng 4,88%, vốn hoá 55,33 triệu đô, volume 8,22 triệu đô tăng 38,31%, FDV 151,44 triệu đô.\n\nOI future OKX khoảng 0,49 triệu đô, funding dương 0,005%, mình thấy phá 0,01519 đô thì short bị dí, còn hụt dưới 0,0148 đô là long muộn dễ bị xả.\n\nAnh em thấy SPK phá đỉnh dựng tiếp, hay long đông quá rồi sắp bị úp?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/spk-2026-12-29-34-final.png"
+    },
+    {
+      "id": "11ab5c63a33b4febb18f85f393fe1bce",
+      "status": "pending",
+      "queued_at": "2026-12-29T08:47:55Z",
+      "text": "$DATA dí gần đỉnh ngày future OKX 0,05889 đô, giá swap 0,05803 đô, long đông gấp 1,16 lần short ae.\n\nCoinMarketCap ghi giá 0,05794 đô tăng 6,31%, vốn hoá 21,04 triệu đô, volume 7,39 triệu đô tăng 30,17%, FDV 60,07 triệu đô.\n\nOI future OKX khoảng 0,54 triệu đô, funding dương 0,005%, phá được 0,05889 đô thì mình nghi short phải cover thêm, còn mất 0,057 đô là long muộn dễ bị xả.\n\nNhìn long đông vậy mà giá chưa qua đỉnh, mình hơi rén ae ạ!",
+      "orbit_text": "$DATA dí gần đỉnh ngày future OKX 0,05889 đô, giá swap 0,05803 đô, long đông gấp 1,16 lần short ae.\n\nCoinMarketCap ghi giá 0,05794 đô tăng 6,31%, vốn hoá 21,04 triệu đô, volume 7,39 triệu đô tăng 30,17%, FDV 60,07 triệu đô.\n\nOI future OKX khoảng 0,54 triệu đô, funding dương 0,005%, phá được 0,05889 đô thì mình nghi short phải cover thêm, còn mất 0,057 đô là long muộn dễ bị xả.\n\nNhìn long đông vậy mà giá chưa qua đỉnh, mình hơi rén ae ạ!",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/data-2026-12-29-35-final.png"
     }
   ]
 }
