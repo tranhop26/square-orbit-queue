@@ -1,0 +1,7 @@
+Đáy future $INIT trên OKX cắm 0,184 đô rồi kéo lại quanh 0,241 đô, mà funding vẫn âm hơn -0,5% ae.
+
+CoinMarketCap ghi giá 0,2499 đô tăng 1,67%, vốn hoá 55,4 triệu đô, volume 17,66 triệu đô, FDV 249,95 triệu đô; OI future OKX khoảng 3,5 triệu đô.
+
+Long/short chỉ 0,5, short đông gấp đôi mà phải trả funding sâu cỡ này, mình thấy giữ trên 0,24 đô thì short càng bị ép, hụt lại là long bắt đáy tự chạy trước.
+
+Anh em thấy INIT ép short dựng tiếp, hay cú cắm 0,184 đô mới là cảnh báo chưa xong?
