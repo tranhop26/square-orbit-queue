@@ -10037,6 +10037,15 @@
       "orbit_text": "$CTC trên OKX quét 0,13345 đô rồi tụt về quanh 0,0758 đô, trong khi CoinMarketCap mới ghi 0,06822 đô ae, chênh nhau nhìn rén thật.\n\nCoinMarketCap ghi CTC tăng 12,95%, vốn hoá 37,49 triệu đô, volume 9,35 triệu đô nổ 158,69%, FDV 37,58 triệu đô.\n\nOKX chưa có future CTC nên ae long/short đứng ngoài nhìn spot tự diễn, mình thấy giữ trên 0,070 đô còn cửa dí lại, mất mốc này là cú quét đỉnh thành bẫy đu giá.\n\nAnh em thấy CTC còn dựng tiếp, hay đỉnh 0,13345 đô chỉ là râu quét cho vui?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/ctc-2026-12-29-33-final.png"
+    },
+    {
+      "id": "18e8fbd9bc9647c0a1859a41388611b6",
+      "status": "pending",
+      "queued_at": "2026-12-29T08:38:39Z",
+      "text": "$SPK dí sát đỉnh ngày future OKX 0,01519 đô, giá swap 0,01517 đô, long đông gấp 1,3 lần short ae.\n\nCoinMarketCap ghi giá 0,01514 đô tăng 4,88%, vốn hoá 55,33 triệu đô, volume 8,22 triệu đô tăng 38,31%, FDV 151,44 triệu đô.\n\nOI future OKX khoảng 0,49 triệu đô, funding dương 0,005%, mình thấy phá 0,01519 đô thì short bị dí, còn hụt dưới 0,0148 đô là long muộn dễ bị xả.\n\nAnh em thấy SPK phá đỉnh dựng tiếp, hay long đông quá rồi sắp bị úp?",
+      "orbit_text": "$SPK dí sát đỉnh ngày future OKX 0,01519 đô, giá swap 0,01517 đô, long đông gấp 1,3 lần short ae.\n\nCoinMarketCap ghi giá 0,01514 đô tăng 4,88%, vốn hoá 55,33 triệu đô, volume 8,22 triệu đô tăng 38,31%, FDV 151,44 triệu đô.\n\nOI future OKX khoảng 0,49 triệu đô, funding dương 0,005%, mình thấy phá 0,01519 đô thì short bị dí, còn hụt dưới 0,0148 đô là long muộn dễ bị xả.\n\nAnh em thấy SPK phá đỉnh dựng tiếp, hay long đông quá rồi sắp bị úp?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/spk-2026-12-29-34-final.png"
     }
   ]
 }
