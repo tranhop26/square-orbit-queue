@@ -9992,6 +9992,15 @@
       "orbit_text": "$YB leo 8,53% lên 0,05265 đô mà long/short future OKX vẫn cân 0,97, chưa bên nào chịu nhường ae.\n\nCoinMarketCap ghi vốn hoá 13,08 triệu đô, volume 3,78 triệu đô tăng 47,08%, FDV 52,65 triệu đô; OI future OKX khoảng 0,23 triệu đô.\n\nĐỉnh ngày future 0,05338 đô sát ngay trên đầu, funding dương nhẹ 0,005%, mình thấy phá đỉnh thì short dễ bị ép, hụt về 0,050 đô thì cú leo này lại thành bẫy long muộn.\n\nAnh em thấy YB phá 0,05338 đô dựng tiếp, hay volume nổ chỉ để xả cho long muộn?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/yb-2026-12-29-28-final.png"
+    },
+    {
+      "id": "83307bce408f48759e05c4facf502539",
+      "status": "pending",
+      "queued_at": "2026-12-29T07:31:17Z",
+      "text": "Đáy future $INIT trên OKX cắm 0,184 đô rồi kéo lại quanh 0,241 đô, mà funding vẫn âm hơn -0,5% ae.\n\nCoinMarketCap ghi giá 0,2499 đô tăng 1,67%, vốn hoá 55,4 triệu đô, volume 17,66 triệu đô, FDV 249,95 triệu đô; OI future OKX khoảng 3,5 triệu đô.\n\nLong/short chỉ 0,5, short đông gấp đôi mà phải trả funding sâu cỡ này, mình thấy giữ trên 0,24 đô thì short càng bị ép, hụt lại là long bắt đáy tự chạy trước.\n\nAnh em thấy INIT ép short dựng tiếp, hay cú cắm 0,184 đô mới là cảnh báo chưa xong?",
+      "orbit_text": "Đáy future $INIT trên OKX cắm 0,184 đô rồi kéo lại quanh 0,241 đô, mà funding vẫn âm hơn -0,5% ae.\n\nCoinMarketCap ghi giá 0,2499 đô tăng 1,67%, vốn hoá 55,4 triệu đô, volume 17,66 triệu đô, FDV 249,95 triệu đô; OI future OKX khoảng 3,5 triệu đô.\n\nLong/short chỉ 0,5, short đông gấp đôi mà phải trả funding sâu cỡ này, mình thấy giữ trên 0,24 đô thì short càng bị ép, hụt lại là long bắt đáy tự chạy trước.\n\nAnh em thấy INIT ép short dựng tiếp, hay cú cắm 0,184 đô mới là cảnh báo chưa xong?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/init-2026-12-29-29-final.png"
     }
   ]
 }
