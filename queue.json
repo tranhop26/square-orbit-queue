@@ -10001,6 +10001,15 @@
       "orbit_text": "Đáy future $INIT trên OKX cắm 0,184 đô rồi kéo lại quanh 0,241 đô, mà funding vẫn âm hơn -0,5% ae.\n\nCoinMarketCap ghi giá 0,2499 đô tăng 1,67%, vốn hoá 55,4 triệu đô, volume 17,66 triệu đô, FDV 249,95 triệu đô; OI future OKX khoảng 3,5 triệu đô.\n\nLong/short chỉ 0,5, short đông gấp đôi mà phải trả funding sâu cỡ này, mình thấy giữ trên 0,24 đô thì short càng bị ép, hụt lại là long bắt đáy tự chạy trước.\n\nAnh em thấy INIT ép short dựng tiếp, hay cú cắm 0,184 đô mới là cảnh báo chưa xong?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/init-2026-12-29-29-final.png"
+    },
+    {
+      "id": "8b2d0e3d00e4412fb5e715400170169c",
+      "status": "pending",
+      "queued_at": "2026-12-29T07:45:35Z",
+      "text": "Funding future $ONE trên OKX dương 0,0476% mà long/short chỉ 1,1 thôi ae, mình nhìn hơi lạ.\n\nCoinPaprika ghi giá 0,000907 đô tăng 4,35%, đỉnh 24h 0,00091276 đô; OI future OKX khoảng 0,91 triệu đô, giá swap 0,000906 đô dí sát đỉnh ngày 0,0009136 đô.\n\nLong phải trả funding cỡ này mà giá không phá nổi 0,0009136 đô thì mình thấy dễ bị xả ngược, còn phá được thì short mới là bên cuống.\n\nAnh em thấy ONE phá đỉnh quét short, hay long đang tự trả phí để đu đỉnh?",
+      "orbit_text": "Funding future $ONE trên OKX dương 0,0476% mà long/short chỉ 1,1 thôi ae, mình nhìn hơi lạ.\n\nCoinPaprika ghi giá 0,000907 đô tăng 4,35%, đỉnh 24h 0,00091276 đô; OI future OKX khoảng 0,91 triệu đô, giá swap 0,000906 đô dí sát đỉnh ngày 0,0009136 đô.\n\nLong phải trả funding cỡ này mà giá không phá nổi 0,0009136 đô thì mình thấy dễ bị xả ngược, còn phá được thì short mới là bên cuống.\n\nAnh em thấy ONE phá đỉnh quét short, hay long đang tự trả phí để đu đỉnh?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/one-2026-12-29-30-final.png"
     }
   ]
 }
