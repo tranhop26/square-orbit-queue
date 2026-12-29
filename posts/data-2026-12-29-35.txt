@@ -1,0 +1,7 @@
+$DATA dí gần đỉnh ngày future OKX 0,05889 đô, giá swap 0,05803 đô, long đông gấp 1,16 lần short ae.
+
+CoinMarketCap ghi giá 0,05794 đô tăng 6,31%, vốn hoá 21,04 triệu đô, volume 7,39 triệu đô tăng 30,17%, FDV 60,07 triệu đô.
+
+OI future OKX khoảng 0,54 triệu đô, funding dương 0,005%, phá được 0,05889 đô thì mình nghi short phải cover thêm, còn mất 0,057 đô là long muộn dễ bị xả.
+
+Nhìn long đông vậy mà giá chưa qua đỉnh, mình hơi rén ae ạ!
