@@ -1,0 +1,7 @@
+Funding future $ONE trên OKX dương 0,0476% mà long/short chỉ 1,1 thôi ae, mình nhìn hơi lạ.
+
+CoinPaprika ghi giá 0,000907 đô tăng 4,35%, đỉnh 24h 0,00091276 đô; OI future OKX khoảng 0,91 triệu đô, giá swap 0,000906 đô dí sát đỉnh ngày 0,0009136 đô.
+
+Long phải trả funding cỡ này mà giá không phá nổi 0,0009136 đô thì mình thấy dễ bị xả ngược, còn phá được thì short mới là bên cuống.
+
+Anh em thấy ONE phá đỉnh quét short, hay long đang tự trả phí để đu đỉnh?
