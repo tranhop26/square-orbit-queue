@@ -1,0 +1,7 @@
+$LDO giữ 15,22 tỷ đô TVL mà vốn hoá chỉ 180,24 triệu đô, lệch này nhìn mãi vẫn thấy lạ ae.
+
+CoinMarketCap ghi giá 0,2190 đô tăng 4,25%, volume 25,46 triệu đô tăng 13,36%, FDV 219,03 triệu đô, holders 85,61K; OI future OKX khoảng 1,69 triệu đô.
+
+Long chỉ đông gấp 1,11 lần short, funding dương 0,01%, mình thấy chưa lấy lại đỉnh ngày 0,2227 đô thì phe long vẫn chưa ép được short chạy.
+
+Anh em thấy $LDO phá 0,2227 đô dựng tiếp, hay TVL to mà token vẫn bị ngó lơ?
