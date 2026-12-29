@@ -10010,6 +10010,15 @@
       "orbit_text": "Funding future $ONE trên OKX dương 0,0476% mà long/short chỉ 1,1 thôi ae, mình nhìn hơi lạ.\n\nCoinPaprika ghi giá 0,000907 đô tăng 4,35%, đỉnh 24h 0,00091276 đô; OI future OKX khoảng 0,91 triệu đô, giá swap 0,000906 đô dí sát đỉnh ngày 0,0009136 đô.\n\nLong phải trả funding cỡ này mà giá không phá nổi 0,0009136 đô thì mình thấy dễ bị xả ngược, còn phá được thì short mới là bên cuống.\n\nAnh em thấy ONE phá đỉnh quét short, hay long đang tự trả phí để đu đỉnh?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/one-2026-12-29-30-final.png"
+    },
+    {
+      "id": "7d9f9ecc6e6a45a08b4b1ceb6ada53aa",
+      "status": "pending",
+      "queued_at": "2026-12-29T07:57:25Z",
+      "text": "Long $UNI đông gấp 1,89 lần short, giá quét 4,855 đô rồi tụt về 4,65 đô, long đu đỉnh hơi đau ae.\n\nCoinPaprika ghi giá 4,6511 đô tăng 5,25%, đỉnh 24h 4,8427 đô; OI future OKX khoảng 23,1 triệu đô, funding dương 0,01%, giá swap 4,647 đô.\n\nLong đông thế này mà không lấy lại 4,855 đô thì mình thấy dễ bị xả tiếp, còn phá đỉnh thì short ít ỏi mới là bên bị dí.\n\nAnh em thấy UNI phá đỉnh dựng tiếp, hay long đông quá rồi sắp bị úp?",
+      "orbit_text": "Long $UNI đông gấp 1,89 lần short, giá quét 4,855 đô rồi tụt về 4,65 đô, long đu đỉnh hơi đau ae.\n\nCoinPaprika ghi giá 4,6511 đô tăng 5,25%, đỉnh 24h 4,8427 đô; OI future OKX khoảng 23,1 triệu đô, funding dương 0,01%, giá swap 4,647 đô.\n\nLong đông thế này mà không lấy lại 4,855 đô thì mình thấy dễ bị xả tiếp, còn phá đỉnh thì short ít ỏi mới là bên bị dí.\n\nAnh em thấy UNI phá đỉnh dựng tiếp, hay long đông quá rồi sắp bị úp?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/uni-2026-12-29-31-final.png"
     }
   ]
 }
