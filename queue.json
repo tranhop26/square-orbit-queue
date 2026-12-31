@@ -11126,6 +11126,15 @@
       "orbit_text": "$BAT phi lên sát 0,0703 đô rồi hụt hơi về 0,06766 đô, vẫn tăng 5,16% trong 24h ae.\n\nCoinMarketCap ghi vốn hoá 101,21 triệu đô, volume 7,95 triệu đô tăng 33,58%, vol/vốn hoá 7,9%, FDV 101,49 triệu đô.\n\nFuture OKX OI khoảng 1,09 triệu đô, long/short 1,15, funding dương nhẹ 0,0032%; chưa qua lại đỉnh ngày thì short còn chỗ gồng, phá được là long dí tiếp, hụt nữa phe đuổi theo dễ tự quét nhau.\n\nAnh em thấy $BAT còn quay lại đỉnh ngày không, hay dựng cột hụt vậy là sắp bị xả thêm một nhịp?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/bat-2026-12-31-45-final.png"
+    },
+    {
+      "id": "2858a801afee492d831e09269233aa86",
+      "status": "pending",
+      "queued_at": "2026-12-31T10:50:07Z",
+      "text": "$SHELL trượt 8,31% về 0,02586 đô, từ vùng 0,02834 đô cắm xuống mà volume còn giảm 22,7% ae.\n\nCoinMarketCap ghi vốn hoá 12,67 triệu đô, volume 5,56 triệu đô, vol/vốn hoá 44,3%, holders 51,75K.\n\nFuture OKX OI khoảng 292 nghìn đô, long/short 0,92, funding dương 0,006%; giá sát đáy ngày 0,02565 đô, thủng là long bắt đáy dễ bị quét tiếp, giữ được thì short đuổi giá cũng phải dè chừng.\n\nAnh em thấy $SHELL giữ nổi quanh 0,02565 đô không, hay còn một nhịp quét đáy nữa?",
+      "orbit_text": "$SHELL trượt 8,31% về 0,02586 đô, từ vùng 0,02834 đô cắm xuống mà volume còn giảm 22,7% ae.\n\nCoinMarketCap ghi vốn hoá 12,67 triệu đô, volume 5,56 triệu đô, vol/vốn hoá 44,3%, holders 51,75K.\n\nFuture OKX OI khoảng 292 nghìn đô, long/short 0,92, funding dương 0,006%; giá sát đáy ngày 0,02565 đô, thủng là long bắt đáy dễ bị quét tiếp, giữ được thì short đuổi giá cũng phải dè chừng.\n\nAnh em thấy $SHELL giữ nổi quanh 0,02565 đô không, hay còn một nhịp quét đáy nữa?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/shell-2026-12-31-46-final.png"
     }
   ]
 }
