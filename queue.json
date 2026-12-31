@@ -10775,6 +10775,15 @@
       "orbit_text": "$NOT lên 0,0002883 đô tăng 7,46% mà funding future OKX lại âm 0,0105%, nhìn hơi ngược ae.\n\nCoinMarketCap ghi vốn hoá 28,66 triệu đô, volume 5,62 triệu đô tăng 39,65%, vol/vốn hoá 19,6%.\n\nOI future OKX khoảng 826 nghìn đô, long/short 1,49; giá sát đỉnh ngày 0,0002894 đô, phá qua thì short trả funding dễ bị dí tiếp, hụt nhịp là long đông dễ quét nhau.\n\nAnh em thấy $NOT còn dí qua đỉnh ngày, hay funding âm kiểu này sắp kéo giá về một nhịp?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/refs/heads/main/images/not-2026-12-31-6-final.png"
+    },
+    {
+      "id": "ea30a90a2f304c389b77fab65395dfe9",
+      "status": "pending",
+      "queued_at": "2026-12-31T02:23:51Z",
+      "text": "$ZETA lên 0,02262 đô tăng 7,22% mà long/short future OKX mới 0,92, short vẫn đông hơn long ae.\n\nCoinMarketCap ghi vốn hoá 39,64 triệu đô, volume 3,25 triệu đô giảm 2,69%, vol/vốn hoá 8,22%.\n\nOI future OKX khoảng 553 nghìn đô, funding dương 0,005%; giá sát đỉnh ngày 0,02274 đô, phá qua thì đám short dễ bị dí, còn hụt là long đuổi giá tự quét nhau.\n\nVolume giảm mà giá cứ dí lên, nhìn hơi khó chịu thật!",
+      "orbit_text": "$ZETA lên 0,02262 đô tăng 7,22% mà long/short future OKX mới 0,92, short vẫn đông hơn long ae.\n\nCoinMarketCap ghi vốn hoá 39,64 triệu đô, volume 3,25 triệu đô giảm 2,69%, vol/vốn hoá 8,22%.\n\nOI future OKX khoảng 553 nghìn đô, funding dương 0,005%; giá sát đỉnh ngày 0,02274 đô, phá qua thì đám short dễ bị dí, còn hụt là long đuổi giá tự quét nhau.\n\nVolume giảm mà giá cứ dí lên, nhìn hơi khó chịu thật!",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/refs/heads/main/images/zeta-2026-12-31-7-final.png"
     }
   ]
 }
