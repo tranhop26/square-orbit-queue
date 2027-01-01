@@ -11387,6 +11387,15 @@
       "orbit_text": "$ARB rơi 7,82% về 0,09348 đô mà long future OKX vẫn đông gấp 1,68 lần short.\n\nCoinMarketCap ghi vốn hoá 673,51 triệu đô, volume 77,18 triệu đô giảm 18,34%, vol/vốn hoá 11,47%, FDV 934,76 triệu đô.\n\nOI future OKX khoảng 8,5 triệu đô, funding âm nhẹ 0,0011%; long đông mà giá cứ trượt thì mình thấy phe long dễ bị ép cắt hơn là short bị squeeze.\n\nAnh em phe bắt đáy $ARB hay phe đứng ngoài chờ nó thủng đáy 0,09264 đô?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/arb-2027-01-01-18-final.png"
+    },
+    {
+      "id": "8cee2e70d1ff4242bf0ddcec752871fe",
+      "status": "pending",
+      "queued_at": "2027-01-01T05:17:23Z",
+      "text": "$AXIS rơi 7,04% về 0,07337 đô mà funding future OKX âm tới 0,416%, short đè giá mà phải trả tiền cho long luôn.\n\nCoinMarketCap ghi vốn hoá 15,05 triệu đô, volume 11,13 triệu đô tăng 14,26%, vol/vốn hoá 74,82%, FDV 73,37 triệu đô, holders 8,14K.\n\nOI future OKX khoảng 0,45 triệu đô, long/short 1,5; mình thấy short trả funding cỡ này mà giá chưa thủng đáy 0,06769 đô thì phe short dễ bị ép đóng hơn.\n\nAnh em phe short $AXIS gồng tiếp hay phe long chờ short bị squeeze đây?",
+      "orbit_text": "$AXIS rơi 7,04% về 0,07337 đô mà funding future OKX âm tới 0,416%, short đè giá mà phải trả tiền cho long luôn.\n\nCoinMarketCap ghi vốn hoá 15,05 triệu đô, volume 11,13 triệu đô tăng 14,26%, vol/vốn hoá 74,82%, FDV 73,37 triệu đô, holders 8,14K.\n\nOI future OKX khoảng 0,45 triệu đô, long/short 1,5; mình thấy short trả funding cỡ này mà giá chưa thủng đáy 0,06769 đô thì phe short dễ bị ép đóng hơn.\n\nAnh em phe short $AXIS gồng tiếp hay phe long chờ short bị squeeze đây?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/axis-2027-01-01-19-final.png"
     }
   ]
 }
