@@ -1,0 +1,7 @@
+$S rơi 8,51% về 0,02395 đô, chart đỏ quạch mà long future OKX vẫn đông gấp 1,45 lần short ae.
+
+CoinMarketCap ghi vốn hoá 104,73 triệu đô, volume 10,11 triệu đô tăng 32,7%, vol/vốn hoá 9,64%, FDV 112,53 triệu đô.
+
+OI future OKX khoảng 0,72 triệu đô, funding âm 0,0257% nên short đang phải trả cho long; thủng đáy ngày 0,02388 đô là long bắt đáy dễ bị quét tiếp.
+
+Anh em thấy $S giữ nổi 0,02388 đô không, hay long đông vậy còn xả thêm nhịp nữa?
