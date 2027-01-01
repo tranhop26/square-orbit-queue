@@ -1,0 +1,7 @@
+$HBAR rơi 5,49% về 0,04334 đô, chart đỏ cả ngày mà bên future OKX short lại đang đông hơn long ae.
+
+CoinMarketCap ghi vốn hoá 1,92 tỷ đô, volume 64,5 triệu đô giảm 5,15%, vol/vốn hoá 3,35%, FDV 2,16 tỷ đô.
+
+OI future OKX khoảng 4,25 triệu đô, long/short chỉ 0,71, funding dương nhẹ 0,0047%; short chen nhau ở đáy ngày 0,04272 đô thì hồi một nhịp là dễ bị quét ngược.
+
+Anh em thấy short đông vậy là còn dí tiếp, hay sắp có cú hồi quét short rồi?
