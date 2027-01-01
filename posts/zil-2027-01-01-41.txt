@@ -1,0 +1,7 @@
+$ZIL mất luôn mốc 0,001 đô, rơi 5,28% về 0,0009789 đô mà long future vẫn đông gấp 1,4 lần short ae.
+
+CoinMarketCap ghi vốn hoá 20,25 triệu đô, volume 2,21 triệu đô giảm 43,12%, vol/vốn hoá 10,95%, FDV 20,56 triệu đô.
+
+Future OKX OI khoảng 0,50 triệu đô, funding dương 0,005%; đáy ngày 0,0009636 đô mà quét lại, mình thấy long bắt đáy dễ bị dí thêm nhịp nữa.
+
+Anh em thấy $ZIL lấy lại 0,001 đô nổi không, hay mất mốc này là còn trôi xuống nữa?
