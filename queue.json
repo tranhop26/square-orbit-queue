@@ -11585,6 +11585,15 @@
       "orbit_text": "$ATOM thủng luôn mốc 1 đô, rơi 5,35% về 0,9531 đô mà long future vẫn đông hơn short ae.\n\nCoinMarketCap ghi vốn hoá 515,11 triệu đô, volume 25,79 triệu đô giảm 24,69%, vol/vốn hoá 5,01%, FDV 515,11 triệu đô.\n\nFuture OKX OI khoảng 3,19 triệu đô, long/short 1,78, funding âm 0,016%; đáy ngày 0,9425 đô mà thủng nữa, mình thấy long bắt đáy dễ bị dí tiếp.\n\nAnh em thấy $ATOM lấy lại 1 đô nổi không, hay mất mốc này là còn trôi xuống nữa?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/atom-2027-01-01-40-final.png"
+    },
+    {
+      "id": "b28e653facc84a78abd456f701c503ac",
+      "status": "pending",
+      "queued_at": "2027-01-01T10:01:27Z",
+      "text": "$ZIL mất luôn mốc 0,001 đô, rơi 5,28% về 0,0009789 đô mà long future vẫn đông gấp 1,4 lần short ae.\n\nCoinMarketCap ghi vốn hoá 20,25 triệu đô, volume 2,21 triệu đô giảm 43,12%, vol/vốn hoá 10,95%, FDV 20,56 triệu đô.\n\nFuture OKX OI khoảng 0,50 triệu đô, funding dương 0,005%; đáy ngày 0,0009636 đô mà quét lại, mình thấy long bắt đáy dễ bị dí thêm nhịp nữa.\n\nAnh em thấy $ZIL lấy lại 0,001 đô nổi không, hay mất mốc này là còn trôi xuống nữa?",
+      "orbit_text": "$ZIL mất luôn mốc 0,001 đô, rơi 5,28% về 0,0009789 đô mà long future vẫn đông gấp 1,4 lần short ae.\n\nCoinMarketCap ghi vốn hoá 20,25 triệu đô, volume 2,21 triệu đô giảm 43,12%, vol/vốn hoá 10,95%, FDV 20,56 triệu đô.\n\nFuture OKX OI khoảng 0,50 triệu đô, funding dương 0,005%; đáy ngày 0,0009636 đô mà quét lại, mình thấy long bắt đáy dễ bị dí thêm nhịp nữa.\n\nAnh em thấy $ZIL lấy lại 0,001 đô nổi không, hay mất mốc này là còn trôi xuống nữa?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/zil-2027-01-01-41-final.png"
     }
   ]
 }
