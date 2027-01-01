@@ -11396,6 +11396,15 @@
       "orbit_text": "$AXIS rơi 7,04% về 0,07337 đô mà funding future OKX âm tới 0,416%, short đè giá mà phải trả tiền cho long luôn.\n\nCoinMarketCap ghi vốn hoá 15,05 triệu đô, volume 11,13 triệu đô tăng 14,26%, vol/vốn hoá 74,82%, FDV 73,37 triệu đô, holders 8,14K.\n\nOI future OKX khoảng 0,45 triệu đô, long/short 1,5; mình thấy short trả funding cỡ này mà giá chưa thủng đáy 0,06769 đô thì phe short dễ bị ép đóng hơn.\n\nAnh em phe short $AXIS gồng tiếp hay phe long chờ short bị squeeze đây?",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/axis-2027-01-01-19-final.png"
+    },
+    {
+      "id": "21cbaafd4bda44f5b41f3e3018a49690",
+      "status": "pending",
+      "queued_at": "2027-01-01T05:28:29Z",
+      "text": "$CVX trượt 7,44% về 0,8305 đô, chart đỏ một mạch từ vùng 0,89 đô xuống mà chưa thấy nhịp hồi nào ra hồn.\n\nCoinMarketCap ghi vốn hoá 83,02 triệu đô, volume 4,04 triệu đô tăng 9,51%, vol/vốn hoá 4,86%, FDV 83,03 triệu đô, holders 34,12K.\n\nFuture OKX OI chỉ khoảng 0,22 triệu đô, long/short 0,92, funding dương 0,005%; OI mỏng vậy mình nghiêng short còn ép được nếu thủng đáy 0,8296 đô, giữ được đáy thì short dễ bị giật ngược.\n\nGiá lịm dần kiểu này, long bắt đáy $CVX giờ gồng mệt luôn!",
+      "orbit_text": "$CVX trượt 7,44% về 0,8305 đô, chart đỏ một mạch từ vùng 0,89 đô xuống mà chưa thấy nhịp hồi nào ra hồn.\n\nCoinMarketCap ghi vốn hoá 83,02 triệu đô, volume 4,04 triệu đô tăng 9,51%, vol/vốn hoá 4,86%, FDV 83,03 triệu đô, holders 34,12K.\n\nFuture OKX OI chỉ khoảng 0,22 triệu đô, long/short 0,92, funding dương 0,005%; OI mỏng vậy mình nghiêng short còn ép được nếu thủng đáy 0,8296 đô, giữ được đáy thì short dễ bị giật ngược.\n\nGiá lịm dần kiểu này, long bắt đáy $CVX giờ gồng mệt luôn!",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/cvx-2027-01-01-20-final.png"
     }
   ]
 }
