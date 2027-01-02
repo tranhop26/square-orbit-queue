@@ -1,0 +1,7 @@
+$CHIP cắm 15,52% về 0,01985 đô, mất mốc 0,02 đô mà long future vẫn đông hơn short ae.
+
+CoinMarketCap ghi vốn hoá 39,71 triệu đô giảm 15,2%, volume 24h 8,87 triệu đô giảm 9,27%, vol/vốn hoá 22,59%, FDV 198,61 triệu đô.
+
+Future OKX quanh 0,01987 đô, đáy ngày 0,01974 đô, long/short 1,27, OI khoảng 1,02 triệu đô, funding dương 0,005%; sát đáy mà long chưa nhả, mình thấy thủng 0,01974 là dễ bị quét thêm.
+
+Anh em thấy $CHIP giữ được 0,01974 đô để hồi không, hay long còn phải nhả thêm một vòng?
