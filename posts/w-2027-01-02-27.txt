@@ -1,0 +1,7 @@
+$W vừa chạm đáy lịch sử 0,005666 đô xong, giờ 0,005680 đô mà long future vẫn chưa buông ae.
+
+CoinMarketCap ghi $W giảm 9,37% 24h, vốn hoá 39,87 triệu đô, volume 10,59 triệu đô tăng 5,33%, vol/vốn hoá 26,48%, FDV 56,9 triệu đô.
+
+Future OKX quanh 0,005671 đô, đáy ngày 0,00562 đô, long/short 1,52, OI khoảng 785 nghìn đô, funding âm 0,0034%; sát đáy lịch sử mà long còn đông, mình thấy mất mốc này là dễ trượt tiếp.
+
+Anh em thấy $W giữ được đáy lịch sử để hồi không, hay long còn phải nhả thêm nữa?
