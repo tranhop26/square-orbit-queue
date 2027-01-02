@@ -12089,6 +12089,15 @@
       "orbit_text": "$UNI đỏ 7,92% về 4,45 đô, volume bật tăng mà long future vẫn đông gấp hơn 2 lần short ae.\n\nCoinMarketCap ghi vốn hoá 2,76 tỷ đô giảm 7,86%, volume 24h 265,91 triệu đô tăng 30,56%, vol/vốn hoá 9,61%, FDV 3,93 tỷ đô.\n\nFuture OKX quanh 4,46 đô, đáy ngày 4,427 đô, long/short 2,17, OI khoảng 22,19 triệu đô, funding dương 0,009%; sát đáy mà long còn chật, mình thấy thủng 4,427 là dễ bị ép thêm.\n\nChart cắm một mạch từ gần 4,95 đô xuống mà phe long vẫn lì ghê!",
       "square_url": "orbit-only",
       "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/uni-2027-01-02-42-final.png"
+    },
+    {
+      "id": "a7b543885ff246a98ad8a7066fb7db25",
+      "status": "pending",
+      "queued_at": "2027-01-02T10:16:43Z",
+      "text": "$ADA rơi 7,05% về 0,1176 đô, đỏ sát đáy ngày mà long future vẫn đông gấp 2,38 lần short ae.\n\nCoinMarketCap ghi vốn hoá 4,33 tỷ đô giảm 6,97%, volume 24h 334,67 triệu đô tăng 7,11%, vol/vốn hoá 7,72%, FDV 5,28 tỷ đô.\n\nFuture OKX quanh 0,1176 đô, đáy ngày 0,1169 đô, OI khoảng 16,77 triệu đô, funding âm 0,066%; short phải trả phí mà giá vẫn không ngóc lên được, mình thấy long đang bị kẹt nhiều hơn là được đỡ.\n\nAnh em nghiêng bên nào, long bắt đáy hay short dí tiếp phá 0,1169?",
+      "orbit_text": "$ADA rơi 7,05% về 0,1176 đô, đỏ sát đáy ngày mà long future vẫn đông gấp 2,38 lần short ae.\n\nCoinMarketCap ghi vốn hoá 4,33 tỷ đô giảm 6,97%, volume 24h 334,67 triệu đô tăng 7,11%, vol/vốn hoá 7,72%, FDV 5,28 tỷ đô.\n\nFuture OKX quanh 0,1176 đô, đáy ngày 0,1169 đô, OI khoảng 16,77 triệu đô, funding âm 0,066%; short phải trả phí mà giá vẫn không ngóc lên được, mình thấy long đang bị kẹt nhiều hơn là được đỡ.\n\nAnh em nghiêng bên nào, long bắt đáy hay short dí tiếp phá 0,1169?",
+      "square_url": "orbit-only",
+      "image_url": "https://raw.githubusercontent.com/tranhop26/square-orbit-queue/main/images/ada-2027-01-02-43-final.png"
     }
   ]
 }
